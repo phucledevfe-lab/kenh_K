@@ -1,0 +1,457 @@
+﻿<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>404 - Không tìm thấy trang | Kênh K</title>
+    <link rel="icon" href="./images/logo/favion-kenhk.png">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="css/home.css">
+    <link rel="stylesheet" href="css/404.css">
+    <script type="module" src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.js"></script>
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+
+            <a href="/" class="logo" aria-label="Kênh K - Trang chủ">
+                <img src="./images/logo/logo-kenhk.png" alt="logo" srcset="">
+            </a>
+
+            <nav class="main-nav" id="mainNav" aria-label="Điều hướng chính">
+                <form class="search-box mobile-search" role="search" autocomplete="off">
+                    <input type="search" name="q" placeholder="Tìm kiếm bài viết..." aria-label="Tìm kiếm bài viết"
+                        autocomplete="off" autocapitalize="none" spellcheck="false">
+                    <button type="submit" aria-label="Tìm kiếm">
+                        <ion-icon name="search-outline"></ion-icon>
+                    </button>
+                </form>
+
+                <ul>
+                    <li><a href="#">AI</a></li>
+                    <li><a href="#">Công nghệ</a></li>
+                    <li><a href="#">Marketing</a></li>
+                    <li><a href="#">Ecommerce</a></li>
+                    <li><a href="#">Startup</a></li>
+                    <li><a href="#">Xu hướng</a></li>
+                    <li><a href="#">Video</a></li>
+                    <li><a href="#">Podcast</a></li>
+                    <li class="nav-more">
+                        <button type="button" class="nav-more-toggle" id="moreToggle" aria-expanded="false"
+                            aria-controls="moreMenu">
+                            More
+                            <ion-icon name="chevron-down-outline"></ion-icon>
+                        </button>
+                        <ul class="nav-more-menu" id="moreMenu">
+                            <li><a href="#">TMĐT</a></li>
+                            <li><a href="#">Case Study</a></li>
+                            <li><a href="#">Sự kiện</a></li>
+                            <li><a href="#">Báo cáo &amp; Tài nguyên</a></li>
+                            <li><a href="#">Newsletter</a></li>
+                        </ul>
+                    </li>
+                </ul>
+                <a href="#" class="btn-cta nav-cta">Đăng ký ngay</a>
+            </nav>
+
+            <div class="header-actions">
+                <div class="search-wrap">
+                    <button type="button" class="action-icon-btn search-toggle" id="searchToggle" aria-label="Tìm kiếm"
+                        aria-expanded="false" aria-controls="searchPanel">
+                        <ion-icon name="search-outline"></ion-icon>
+                    </button>
+
+                    <div class="search-panel" id="searchPanel">
+                        <div class="search-panel-inner">
+                            <form class="search-form" role="search" autocomplete="off">
+                                <ion-icon name="search-outline"></ion-icon>
+                                <input type="search" id="searchInput" name="q" placeholder="Tìm kiếm bài viết..."
+                                    autocomplete="off" autocapitalize="none" spellcheck="false">
+                            </form>
+                            <button type="button" class="search-panel-close" id="searchPanelClose"
+                                aria-label="Đóng tìm kiếm">
+                                <ion-icon name="close-outline"></ion-icon>
+                            </button>
+                        </div>
+                        <div class="search-results">
+                            <p class="search-results-label" id="searchResultsLabel">Bài viết mới nhất</p>
+                            <ul class="search-suggestions" id="searchSuggestions">
+                                <li class="search-item"
+                                    data-title="AI tạo sinh: Cuộc đua công cụ định hình lại cách doanh nghiệp vận hành">
+                                    <a href="#">
+                                        <span class="search-thumb"><img src="https://picsum.photos/seed/kenhk-s1/120/68"
+                                                alt="" loading="lazy"></span>
+                                        <span class="search-item-body">
+                                            <span class="tag-text tag-text--ai">AI</span>
+                                            <span class="search-item-title">AI tạo sinh: Cuộc đua công cụ định hình lại
+                                                cách doanh nghiệp vận hành</span>
+                                            <span class="search-item-meta"><ion-icon name="time-outline"></ion-icon>6
+                                                phút đọc</span>
+                                        </span>
+                                    </a>
+                                </li>
+                                <li class="search-item"
+                                    data-title="Performance Marketing 2026: Tối ưu ROAS trong kỷ nguyên tự động hóa">
+                                    <a href="#">
+                                        <span class="search-thumb"><img src="https://picsum.photos/seed/kenhk-s2/120/68"
+                                                alt="" loading="lazy"></span>
+                                        <span class="search-item-body">
+                                            <span class="tag-text tag-text--marketing">MARKETING</span>
+                                            <span class="search-item-title">Performance Marketing 2026: Tối ưu ROAS
+                                                trong kỷ nguyên tự động hóa</span>
+                                            <span class="search-item-meta"><ion-icon name="time-outline"></ion-icon>7
+                                                phút đọc</span>
+                                        </span>
+                                    </a>
+                                </li>
+                                <li class="search-item"
+                                    data-title="TikTok Shop tăng trưởng 300%: Cơ hội và cách bán hàng hiệu quả">
+                                    <a href="#">
+                                        <span class="search-thumb"><img src="https://picsum.photos/seed/kenhk-s3/120/68"
+                                                alt="" loading="lazy"></span>
+                                        <span class="search-item-body">
+                                            <span class="tag-text tag-text--tmdt">TMĐT</span>
+                                            <span class="search-item-title">TikTok Shop tăng trưởng 300%: Cơ hội &amp;
+                                                cách bán hàng hiệu quả</span>
+                                            <span class="search-item-meta"><ion-icon name="time-outline"></ion-icon>6
+                                                phút đọc</span>
+                                        </span>
+                                    </a>
+                                </li>
+                                <li class="search-item"
+                                    data-title="Startup Việt và xu hướng thương mại điện tử tại Đông Nam Á">
+                                    <a href="#">
+                                        <span class="search-thumb"><img src="https://picsum.photos/seed/kenhk-s4/120/68"
+                                                alt="" loading="lazy"></span>
+                                        <span class="search-item-body">
+                                            <span class="tag-text tag-text--startup">STARTUP</span>
+                                            <span class="search-item-title">Startup Việt &amp; xu hướng thương mại điện
+                                                tử tại Đông Nam Á</span>
+                                            <span class="search-item-meta"><ion-icon name="time-outline"></ion-icon>5
+                                                phút đọc</span>
+                                        </span>
+                                    </a>
+                                </li>
+                            </ul>
+                            <p class="search-empty" id="searchEmpty" hidden>Không tìm thấy bài viết phù hợp.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <button type="button" class="action-icon-btn" id="themeToggle" aria-label="Chuyển giao diện sáng/tối"
+                    aria-pressed="false">
+                    <ion-icon name="moon-outline"></ion-icon>
+                </button>
+
+                <a href="#" class="btn-cta">Đăng ký ngay</a>
+
+                <button type="button" class="menu-toggle" id="menuToggle" aria-label="Mở menu" aria-expanded="false"
+                    aria-controls="mainNav">
+                    <ion-icon name="menu-outline"></ion-icon>
+                </button>
+            </div>
+
+        </div>
+    </header>
+
+    <main class="notfound-page">
+        <canvas class="notfound-canvas" id="notfoundCanvas" aria-hidden="true"></canvas>
+
+        <section class="container notfound-hero">
+            <div class="notfound-copy">
+                <p class="error-code">404</p>
+                <h1>Oops! Không tìm thấy trang <span>👋</span></h1>
+                <p class="notfound-desc">Trang bạn đang tìm kiếm có thể đã bị xóa, đổi tên hoặc tạm thời không khả dụng.
+                    Đừng lo, hãy thử những gợi ý bên dưới hoặc tìm kiếm nội dung bạn quan tâm nhé!</p>
+                <form class="notfound-search" autocomplete="off">
+                    <input type="text" name="q" placeholder="Tìm kiếm bài viết, chủ đề, chuyên mục..."
+                        autocomplete="off" spellcheck="false">
+                    <button type="submit" aria-label="Tìm kiếm"><ion-icon name="search-outline"></ion-icon></button>
+                </form>
+                <div class="hero-actions">
+                    <a href="/" class="hero-btn hero-btn--primary"><ion-icon name="home-outline"></ion-icon>Về trang
+                        chủ</a>
+                    <a href="#suggested" class="hero-btn"><ion-icon name="compass-outline"></ion-icon>Khám phá bài
+                        viết</a>
+                    <a href="#categories" class="hero-btn"><ion-icon name="grid-outline"></ion-icon>Chuyên mục nổi
+                        bật</a>
+                </div>
+            </div>
+            <div class="notfound-visual" data-tilt>
+                <span class="orbit orbit--one"></span>
+                <span class="orbit orbit--two"></span>
+                <img src="./images/404/page404-Photoroom.png" alt="Robot Kênh K tìm kiếm trang thất lạc">
+            </div>
+        </section>
+
+        <section class="container suggested" id="suggested">
+            <div class="section-line">
+                <h2><ion-icon name="star"></ion-icon>Bài viết gợi ý cho bạn</h2>
+                <a href="#">Xem tất cả <ion-icon name="arrow-forward-outline"></ion-icon></a>
+            </div>
+            <div class="suggest-grid">
+                <article class="suggest-card reveal-card">
+                    <a href="#" class="suggest-media">
+                        <img src="https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=800&q=80"
+                            alt="8 công cụ AI miễn phí" loading="lazy">
+                        <span class="suggest-tag suggest-tag--ai">AI</span>
+                    </a>
+                    <div class="suggest-body">
+                        <h3><a href="#">8 công cụ AI miễn phí giúp nâng cao năng suất mỗi ngày</a></h3>
+                        <div class="suggest-meta">
+                            <div class="avatar--xs"><img src="https://i.pravatar.cc/48?img=12" alt="Trung Hiếu"></div>
+                            <span class="suggest-author">Trung Hiếu</span>
+                            <span class="suggest-dot"></span>
+                            <span class="suggest-time">6 phút đọc</span>
+                        </div>
+                    </div>
+                </article>
+                <article class="suggest-card reveal-card">
+                    <a href="#" class="suggest-media">
+                        <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=800&q=80"
+                            alt="Branding 2024" loading="lazy">
+                        <span class="suggest-tag suggest-tag--marketing">Marketing</span>
+                    </a>
+                    <div class="suggest-body">
+                        <h3><a href="#">Branding 2024: Xây dựng thương hiệu bền vững trong thời đại AI</a></h3>
+                        <div class="suggest-meta">
+                            <div class="avatar--xs"><img src="https://i.pravatar.cc/48?img=23" alt="Mai Hương"></div>
+                            <span class="suggest-author">Mai Hương</span>
+                            <span class="suggest-dot"></span>
+                            <span class="suggest-time">7 phút đọc</span>
+                        </div>
+                    </div>
+                </article>
+                <article class="suggest-card reveal-card">
+                    <a href="#" class="suggest-media">
+                        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=800&q=80"
+                            alt="Google IO 2024" loading="lazy">
+                        <span class="suggest-tag suggest-tag--tech">Công nghệ</span>
+                    </a>
+                    <div class="suggest-body">
+                        <h3><a href="#">Google I/O 2024: Những thông báo đáng chú ý nhất</a></h3>
+                        <div class="suggest-meta">
+                            <div class="avatar--xs"><img src="https://i.pravatar.cc/48?img=31" alt="Hải Đăng"></div>
+                            <span class="suggest-author">Hải Đăng</span>
+                            <span class="suggest-dot"></span>
+                            <span class="suggest-time">5 phút đọc</span>
+                        </div>
+                    </div>
+                </article>
+                <article class="suggest-card reveal-card">
+                    <a href="#" class="suggest-media">
+                        <img src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?auto=format&fit=crop&w=800&q=80"
+                            alt="TikTok Shop" loading="lazy">
+                        <span class="suggest-tag suggest-tag--ecom">TMĐT</span>
+                    </a>
+                    <div class="suggest-body">
+                        <h3><a href="#">TikTok Shop tăng trưởng 300% tại Đông Nam Á</a></h3>
+                        <div class="suggest-meta">
+                            <div class="avatar--xs"><img src="https://i.pravatar.cc/48?img=44" alt="Thảo Vy"></div>
+                            <span class="suggest-author">Thảo Vy</span>
+                            <span class="suggest-dot"></span>
+                            <span class="suggest-time">4 phút đọc</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="container category-explore" id="categories">
+            <div class="section-line">
+                <h2><ion-icon name="flash"></ion-icon>Khám phá chuyên mục nổi bật</h2>
+            </div>
+            <div class="category-grid">
+                <a href="#" class="category-card reveal-card"><span><img src="./images/404/ai-Photoroom.png"
+                            alt=""></span><strong>AI</strong>
+                    <p>Tin tức, công cụ và xu hướng trí tuệ nhân tạo mới nhất</p><small>256 bài viết <ion-icon
+                            name="arrow-forward-outline"></ion-icon></small>
+                </a>
+                <a href="#" class="category-card reveal-card"><span><img src="./images/404/cong-nghe-Photoroom.png"
+                            alt=""></span><strong>Công nghệ</strong>
+                    <p>Cập nhật các xu hướng và sản phẩm công nghệ</p><small>312 bài viết <ion-icon
+                            name="arrow-forward-outline"></ion-icon></small>
+                </a>
+                <a href="#" class="category-card reveal-card"><span><img src="./images/404/marketing-Photoroom.png"
+                            alt=""></span><strong>Marketing</strong>
+                    <p>Chiến lược, công cụ và case study marketing thực chiến</p><small>278 bài viết <ion-icon
+                            name="arrow-forward-outline"></ion-icon></small>
+                </a>
+                <a href="#" class="category-card reveal-card"><span><img src="./images/404/ecomerce-Photoroom.png"
+                            alt=""></span><strong>Ecommerce</strong>
+                    <p>Kinh doanh online, nền tảng và tối ưu chuyển đổi</p><small>198 bài viết <ion-icon
+                            name="arrow-forward-outline"></ion-icon></small>
+                </a>
+                <a href="#" class="category-card reveal-card"><span><img src="./images/404/star-up-Photoroom.png"
+                            alt=""></span><strong>Startup</strong>
+                    <p>Câu chuyện startup, gọi vốn và tăng trưởng</p><small>146 bài viết <ion-icon
+                            name="arrow-forward-outline"></ion-icon></small>
+                </a>
+                <a href="#" class="category-card reveal-card"><span><img src="./images/404/xu-huong-Photoroom.png"
+                            alt=""></span><strong>Xu hướng</strong>
+                    <p>Những xu hướng nổi bật định hình tương lai</p><small>189 bài viết <ion-icon
+                            name="arrow-forward-outline"></ion-icon></small>
+                </a>
+            </div>
+        </section>
+
+        <section class="container support-band reveal-card">
+            <div>
+                <h2>Không tìm thấy điều bạn cần?</h2>
+                <p>Gửi yêu cầu cho chúng tôi, đội ngũ Kênh K sẽ hỗ trợ bạn sớm nhất có thể.</p>
+                <a href="#"><ion-icon name="chatbubble-outline"></ion-icon>Liên hệ hỗ trợ</a>
+            </div>
+            <div class="support-visual">
+                <span class="support-orbit"></span>
+                <span class="support-dot"></span>
+                <svg class="support-trail" viewBox="0 0 330 150" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M0 96 C 60 110, 90 60, 78 38 C 130 56, 190 36, 330 24" fill="none" stroke="#C2CCF4"
+                        stroke-width="2" opacity=".6"></path>
+                    <path d="M2 104 C 30 112, 44 94, 38 80" fill="none" stroke="#A9B8F2" stroke-width="2"
+                        stroke-dasharray="2 6" stroke-linecap="round" opacity=".6"></path>
+                </svg>
+                <svg class="support-plane-wind" viewBox="0 0 520 210" xmlns="http://www.w3.org/2000/svg"
+                    aria-hidden="true">
+                    <path class="wind-line wind-line--one"
+                        d="M18 150 C 108 132, 150 94, 218 86 C 294 76, 358 104, 496 36" fill="none"></path>
+                    <path class="wind-line wind-line--two"
+                        d="M126 168 C 184 154, 206 118, 270 112 C 336 106, 382 128, 474 92" fill="none"></path>
+                    <path class="wind-line wind-line--three"
+                        d="M4 184 C 72 178, 112 168, 158 138 C 212 104, 274 94, 356 112" fill="none"></path>
+                    <path class="wind-line wind-line--four"
+                        d="M86 130 C 150 112, 190 92, 262 94 C 324 96, 378 108, 456 72" fill="none"></path>
+                    <path class="wind-line wind-line--five"
+                        d="M34 116 C 92 104, 124 76, 184 70 C 238 64, 294 78, 356 56" fill="none"></path>
+                </svg>
+                <svg class="support-plane" viewBox="0 0 110 90" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M2 46 L102 4 L58 86 L44 52 Z" fill="url(#supportPlaneGrad)"></path>
+                    <path d="M44 52 L102 4 L64 64 Z" fill="#ffffff" opacity=".28"></path>
+                    <path d="M2 46 L44 52 L58 86 Z" fill="#3D58D6" opacity=".35"></path>
+                    <defs>
+                        <linearGradient id="supportPlaneGrad" x1="0" y1="0" x2="1" y2="1">
+                            <stop offset="0" stop-color="#8AA4FF"></stop>
+                            <stop offset="1" stop-color="#6D35FF"></stop>
+                        </linearGradient>
+                    </defs>
+                </svg>
+                <svg class="support-envelope" viewBox="0 0 200 160" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M20 80 L100 26 L180 80 Z" fill="#5C77E0"></path>
+                    <rect x="56" y="12" width="90" height="78" rx="8" fill="#ffffff"></rect>
+                    <line x1="72" y1="34" x2="130" y2="34" stroke="#DDE3F8" stroke-width="6" stroke-linecap="round">
+                    </line>
+                    <line x1="72" y1="52" x2="130" y2="52" stroke="#E7EAF9" stroke-width="6" stroke-linecap="round">
+                    </line>
+                    <line x1="72" y1="70" x2="112" y2="70" stroke="#E7EAF9" stroke-width="6" stroke-linecap="round">
+                    </line>
+                    <path d="M20 80 L100 134 L180 80 L180 138 Q180 148 170 148 L30 148 Q20 148 20 138 Z"
+                        fill="url(#supportEnvGrad)"></path>
+                    <path d="M20 80 L100 134 L180 80" fill="none" stroke="#ffffff" stroke-opacity=".3" stroke-width="3">
+                    </path>
+                    <defs>
+                        <linearGradient id="supportEnvGrad" x1="0" y1="0" x2="1" y2="1">
+                            <stop offset="0" stop-color="#3D63ED"></stop>
+                            <stop offset="1" stop-color="#7B3FFC"></stop>
+                        </linearGradient>
+                    </defs>
+                </svg>
+            </div>
+        </section>
+
+        <section class="container stats-band reveal-card">
+            <div><img src="./images/404/luot-doc-Photoroom.png" alt=""><strong data-count="2.5">2.5M+</strong><span>Lượt
+                    người đọc mỗi tháng</span><small><b>+30%</b> so với tháng trước</small></div>
+            <div><img src="./images/404/mail-Photoroom.png" alt=""><strong data-count="420">420K+</strong><span>Người
+                    đăng ký bản tin</span><small><b>+25%</b> so với tháng trước</small></div>
+            <div><img src="./images/404/bai-viet-Photoroom.png" alt=""><strong data-count="12">12K+</strong><span>Bài
+                    viết chuyên sâu</span><small><b>+18%</b> so với tháng trước</small></div>
+            <div><img src="./images/404/muc-do-hai-long-Photoroom.png" alt=""><strong
+                    data-count="95">95%</strong><span>Độc giả hài lòng</span><small>Dựa trên khảo sát</small></div>
+            <div><img src="./images/404/top-Photoroom.png" alt=""><strong>Top 10</strong><span>Website công
+                    nghệ</span><small>được yêu thích nhất 2024</small></div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <div class="footer-brand">
+                <a href="/" class="footer-logo"><img src="./images/logo/logo-kenhk.png" alt="Kênh K"></a>
+                <p>Kênh K là nền tảng nội dung hàng đầu về công nghệ, marketing và thương mại điện tử dành cho doanh
+                    nghiệp và nhà sáng tạo Việt Nam.</p>
+                <ul class="footer-social">
+                    <li><a href="#" aria-label="Facebook"><ion-icon name="logo-facebook"></ion-icon></a></li>
+                    <li><a href="#" aria-label="LinkedIn"><ion-icon name="logo-linkedin"></ion-icon></a></li>
+                    <li><a href="#" aria-label="YouTube"><ion-icon name="logo-youtube"></ion-icon></a></li>
+                    <li><a href="#" aria-label="TikTok"><ion-icon name="logo-tiktok"></ion-icon></a></li>
+                    <li><a href="#" aria-label="RSS"><ion-icon name="logo-rss"></ion-icon></a></li>
+                </ul>
+            </div>
+            <nav class="footer-col" aria-label="Chuyên mục">
+                <h3>Chuyên mục</h3>
+                <ul>
+                    <li><a href="#">Công nghệ</a></li>
+                    <li><a href="#">Marketing</a></li>
+                    <li><a href="#">Thương mại điện tử (TMĐT)</a></li>
+                    <li><a href="#">AI</a></li>
+                    <li><a href="#">Startup</a></li>
+                    <li><a href="#">Case Study</a></li>
+                    <li><a href="#">Video</a></li>
+                </ul>
+            </nav>
+            <nav class="footer-col" aria-label="Tiện ích">
+                <h3>Tiện ích</h3>
+                <ul>
+                    <li><a href="#">Báo cáo &amp; Tài nguyên</a></li>
+                    <li><a href="#">Sự kiện</a></li>
+                    <li><a href="#">Podcast</a></li>
+                    <li><a href="#">Jobs</a></li>
+                    <li><a href="#">Newsletter</a></li>
+                    <li><a href="#">Cộng đồng Kênh K</a></li>
+                </ul>
+            </nav>
+            <nav class="footer-col" aria-label="Về chúng tôi">
+                <h3>Về chúng tôi</h3>
+                <ul>
+                    <li><a href="#">Giới thiệu</a></li>
+                    <li><a href="#">Liên hệ</a></li>
+                    <li><a href="#">Quảng cáo</a></li>
+                    <li><a href="#">Điều khoản sử dụng</a></li>
+                    <li><a href="#">Chính sách bảo mật</a></li>
+                </ul>
+            </nav>
+            <div class="footer-col footer-connect">
+                <h3>Kết nối với chúng tôi</h3>
+                <div class="footer-apps">
+                    <a href="#" class="app-btn" aria-label="Tải trên App Store">
+                        <img class="app-btn-icon" src="./images/footer/app-store.png" alt="" loading="lazy">
+                        <span class="app-btn-label"><small>Tải trên</small>App Store</span>
+                    </a>
+                    <a href="#" class="app-btn" aria-label="Tải trên Google Play">
+                        <img class="app-btn-icon" src="./images/footer/google-play.png" alt="" loading="lazy">
+                        <span class="app-btn-label"><small>Tải trên</small>Google Play</span>
+                    </a>
+                </div>
+                <p class="footer-community-label">Tham gia cộng đồng Kênh K</p>
+                <div class="footer-community">
+                    <span class="avatar"><img src="https://i.pravatar.cc/64?img=1" alt=""></span>
+                    <span class="avatar"><img src="https://i.pravatar.cc/64?img=5" alt=""></span>
+                    <span class="avatar"><img src="https://i.pravatar.cc/64?img=8" alt=""></span>
+                    <span class="avatar"><img src="https://i.pravatar.cc/64?img=15" alt=""></span>
+                    <span class="avatar"><img src="https://i.pravatar.cc/64?img=24" alt=""></span>
+                    <span class="avatar"><img src="https://i.pravatar.cc/64?img=32" alt=""></span>
+                    <span class="avatar avatar--count">+1.2K</span>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">© 2026 Kênh K. All rights reserved.</div>
+        </div>
+    </footer>
+
+    <script src="js/home.js"></script>
+    <script src="js/404.js"></script>
+</body>
+
+</html>

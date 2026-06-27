@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Theme Setting | Kênh K Admin</title>
+    <link rel="icon" href="./images/logo/favion-kenhk.png">
+    <link rel="stylesheet" href="css/admin-theme-setting.css">
+    <script type="module" src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.js"></script>
+</head>
+
+<body>
+    <div class="admin-shell">
+        <aside class="admin-sidebar" id="adminSidebar">
+            <div class="sidebar-brand">
+                <a href="admin-theme-setting.html" aria-label="Kênh K Admin">
+                    <img src="./images/logo/logo-kenhk.png" alt="Kênh K">
+                    <span>Admin</span>
+                </a>
+            </div>
+
+            <nav class="sidebar-nav" aria-label="Điều hướng quản trị">
+                <a href="#" class="nav-link">
+                    <ion-icon name="home-outline"></ion-icon>
+                    <span>Tổng quan</span>
+                </a>
+
+                <p class="nav-section">Quản lý nội dung</p>
+                <a href="#" class="nav-link">
+                    <ion-icon name="newspaper-outline"></ion-icon>
+                    <span>Bài viết</span>
+                </a>
+                <a href="#" class="nav-link">
+                    <ion-icon name="git-branch-outline"></ion-icon>
+                    <span>Danh mục</span>
+                </a>
+                <a href="#" class="nav-link">
+                    <ion-icon name="pricetag-outline"></ion-icon>
+                    <span>Tags</span>
+                </a>
+                <a href="#" class="nav-link">
+                    <ion-icon name="document-text-outline"></ion-icon>
+                    <span>Trang tĩnh</span>
+                </a>
+                <a href="#" class="nav-link">
+                    <ion-icon name="image-outline"></ion-icon>
+                    <span>Media</span>
+                </a>
+
+                <p class="nav-section">Quản lý người dùng</p>
+                <a href="#" class="nav-link">
+                    <ion-icon name="people-outline"></ion-icon>
+                    <span>Người dùng</span>
+                </a>
+                <a href="#" class="nav-link">
+                    <ion-icon name="shield-checkmark-outline"></ion-icon>
+                    <span>Phân quyền</span>
+                </a>
+                <a href="#" class="nav-link">
+                    <ion-icon name="apps-outline"></ion-icon>
+                    <span>Vai trò</span>
+                </a>
+
+                <p class="nav-section">Marketing</p>
+                <a href="#" class="nav-link">
+                    <ion-icon name="easel-outline"></ion-icon>
+                    <span>Popup & Banner</span>
+                </a>
+                <a href="#" class="nav-link">
+                    <ion-icon name="reader-outline"></ion-icon>
+                    <span>Form liên hệ</span>
+                </a>
+                <a href="#" class="nav-link">
+                    <ion-icon name="paper-plane-outline"></ion-icon>
+                    <span>Email Marketing</span>
+                </a>
+                <a href="#" class="nav-link">
+                    <ion-icon name="notifications-outline"></ion-icon>
+                    <span>Thông báo đẩy</span>
+                </a>
+
+                <p class="nav-section">Cài đặt hệ thống</p>
+                <a href="#" class="nav-link">
+                    <ion-icon name="settings-outline"></ion-icon>
+                    <span>Cài đặt chung</span>
+                </a>
+                <a href="#" class="nav-link active">
+                    <ion-icon name="color-palette-outline"></ion-icon>
+                    <span>Theme Setting</span>
+                </a>
+                <a href="#" class="nav-link">
+                    <ion-icon name="menu-outline"></ion-icon>
+                    <span>Menu</span>
+                </a>
+                <a href="#" class="nav-link">
+                    <ion-icon name="grid-outline"></ion-icon>
+                    <span>Widget</span>
+                </a>
+                <a href="#" class="nav-link">
+                    <ion-icon name="link-outline"></ion-icon>
+                    <span>Tích hợp</span>
+                </a>
+                <a href="#" class="nav-link">
+                    <ion-icon name="analytics-outline"></ion-icon>
+                    <span>SEO & Analytics</span>
+                </a>
+
+                <p class="nav-section">Công cụ</p>
+                <a href="#" class="nav-link">
+                    <ion-icon name="cloud-upload-outline"></ion-icon>
+                    <span>Sao lưu dữ liệu</span>
+                </a>
+                <a href="#" class="nav-link">
+                    <ion-icon name="receipt-outline"></ion-icon>
+                    <span>Nhật ký hệ thống</span>
+                </a>
+            </nav>
+
+            <button class="sidebar-collapse" type="button" id="sidebarCollapse">
+                <ion-icon name="exit-outline"></ion-icon>
+                <span>Thu gọn</span>
+            </button>
+        </aside>
+
+        <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+
+        <main class="admin-main">
+            <header class="admin-topbar">
+                <button class="icon-button menu-button" type="button" id="sidebarToggle" aria-label="Mở menu">
+                    <ion-icon name="menu-outline"></ion-icon>
+                </button>
+
+                <form class="admin-search" role="search">
+                    <ion-icon name="search-outline"></ion-icon>
+                    <input type="search" placeholder="Tìm kiếm trong hệ thống..." aria-label="Tìm kiếm trong hệ thống">
+                    <kbd>Ctrl + /</kbd>
+                </form>
+
+                <div class="topbar-actions">
+                    <div class="theme-toggle" data-theme-toggle>
+                        <span class="theme-toggle-bg"></span>
+                        <button class="theme-toggle-btn active" type="button" data-theme-value="light"
+                            aria-label="Chế độ sáng">
+                            <ion-icon name="sunny-outline"></ion-icon>
+                        </button>
+                        <button class="theme-toggle-btn" type="button" data-theme-value="dark" aria-label="Chế độ tối">
+                            <ion-icon name="moon-outline"></ion-icon>
+                        </button>
+                    </div>
+                    <button class="icon-button has-badge" type="button" aria-label="Thông báo">
+                        <ion-icon name="notifications-outline"></ion-icon>
+                    </button>
+                    <button class="admin-profile" type="button" aria-label="Tài khoản">
+                        <span class="profile-avatar">TĐ</span>
+                        <span class="profile-info">
+                            <strong>Trung Đức</strong>
+                            <small>Super Admin</small>
+                        </span>
+                        <ion-icon name="chevron-down-outline"></ion-icon>
+                    </button>
+                </div>
+            </header>
+
+            <section class="admin-content">
+                <div class="page-head">
+                    <div>
+                        <nav class="breadcrumb" aria-label="Breadcrumb">
+                            <a href="#">Trang chủ</a>
+                            <ion-icon name="chevron-forward-outline"></ion-icon>
+                            <a href="#">Cài đặt hệ thống</a>
+                            <ion-icon name="chevron-forward-outline"></ion-icon>
+                            <span>Theme Setting</span>
+                        </nav>
+                        <h1>Theme Setting</h1>
+                        <p>Tùy chỉnh giao diện và trải nghiệm người dùng trên website</p>
+                    </div>
+
+                    <div class="page-actions">
+                        <a class="outline-action" href="index.html" target="_blank" rel="noreferrer">
+                            Xem website
+                            <ion-icon name="open-outline"></ion-icon>
+                        </a>
+                        <button class="primary-action" type="button">
+                            <ion-icon name="save-outline"></ion-icon>
+                            Lưu thay đổi
+                        </button>
+                    </div>
+                </div>
+
+                <div class="settings-tabs" role="tablist" aria-label="Theme settings">
+                    <button class="tab-button active" type="button" data-tab="overview">Tổng quan</button>
+                    <button class="tab-button" type="button" data-tab="colors">Màu sắc</button>
+                    <button class="tab-button" type="button" data-tab="typography">Typography</button>
+                    <button class="tab-button" type="button" data-tab="header">Header</button>
+                    <button class="tab-button" type="button" data-tab="footer">Footer</button>
+                    <button class="tab-button" type="button" data-tab="advanced">Nâng cao</button>
+                    <button class="tab-button" type="button" data-tab="other">Khác</button>
+                </div>
+
+                <div class="settings-grid">
+                    <section class="setting-card theme-card">
+                        <div class="card-head">
+                            <h2>Chọn theme</h2>
+                            <p>Lựa chọn giao diện cho website</p>
+                        </div>
+
+                        <div class="theme-options">
+                            <button class="theme-option selected" type="button">
+                                <span class="theme-preview theme-preview-light">
+                                    <span></span>
+                                    <span></span>
+                                    <span></span>
+                                </span>
+                                <strong>Kênh K Light</strong>
+                                <small>Đang sử dụng</small>
+                            </button>
+                            <button class="theme-option" type="button">
+                                <span class="theme-preview theme-preview-dark">
+                                    <span></span>
+                                    <span></span>
+                                    <span></span>
+                                </span>
+                                <strong>Kênh K Dark</strong>
+                            </button>
+                            <button class="theme-option" type="button">
+                                <span class="theme-preview theme-preview-modern">
+                                    <span></span>
+                                    <span></span>
+                                    <span></span>
+                                </span>
+                                <strong>Kênh K Modern</strong>
+                            </button>
+                        </div>
+                    </section>
+
+                    <section class="setting-card quick-card">
+                        <div class="card-head">
+                            <h2>Tùy chọn nhanh</h2>
+                            <p>Chế độ giao diện</p>
+                        </div>
+
+                        <div class="segmented-control">
+                            <button class="segment active" type="button">
+                                <ion-icon name="sunny-outline"></ion-icon>
+                                Sáng
+                            </button>
+                            <button class="segment" type="button">
+                                <ion-icon name="moon-outline"></ion-icon>
+                                Tối
+                            </button>
+                        </div>
+
+                        <p class="control-label">Kiểu bo góc</p>
+                        <div class="segmented-control">
+                            <button class="segment" type="button">Nhỏ</button>
+                            <button class="segment active" type="button">Vừa</button>
+                            <button class="segment" type="button">Lớn</button>
+                        </div>
+
+                        <div class="inline-setting">
+                            <span>
+                                <strong>Hiệu ứng chuyển động</strong>
+                                <small>Bật hiệu ứng</small>
+                            </span>
+                            <button class="switch is-on" type="button" aria-label="Bật hiệu ứng chuyển động"></button>
+                        </div>
+                    </section>
+                </div>
+
+                <section class="setting-card full-card">
+                    <div class="card-head">
+                        <h2>Màu sắc chính</h2>
+                        <p>Tùy chỉnh bảng màu chủ đạo của website</p>
+                    </div>
+                    <div class="color-grid">
+                        <label class="color-field">
+                            <span>Màu chính</span>
+                            <span class="color-input">
+                                <i style="--swatch:#4f46e5"></i>
+                                <input value="#4F46E5" aria-label="Màu chính">
+                            </span>
+                        </label>
+                        <label class="color-field">
+                            <span>Màu phụ</span>
+                            <span class="color-input">
+                                <i style="--swatch:#8b5cf6"></i>
+                                <input value="#8B5CF6" aria-label="Màu phụ">
+                            </span>
+                        </label>
+                        <label class="color-field">
+                            <span>Màu thành công</span>
+                            <span class="color-input">
+                                <i style="--swatch:#10b981"></i>
+                                <input value="#10B981" aria-label="Màu thành công">
+                            </span>
+                        </label>
+                        <label class="color-field">
+                            <span>Màu cảnh báo</span>
+                            <span class="color-input">
+                                <i style="--swatch:#f59e0b"></i>
+                                <input value="#F59E0B" aria-label="Màu cảnh báo">
+                            </span>
+                        </label>
+                        <label class="color-field">
+                            <span>Màu nguy hiểm</span>
+                            <span class="color-input">
+                                <i style="--swatch:#ef4444"></i>
+                                <input value="#EF4444" aria-label="Màu nguy hiểm">
+                            </span>
+                        </label>
+                    </div>
+                </section>
+
+                <section class="setting-card full-card">
+                    <div class="card-head">
+                        <h2>Logo & Favicon</h2>
+                        <p>Tải lên logo và favicon cho website</p>
+                    </div>
+                    <div class="upload-grid">
+                        <article class="upload-item">
+                            <h3>Logo chính</h3>
+                            <p>Kích thước khuyến nghị: 200x60px</p>
+                            <div class="logo-preview wide">
+                                <img src="./images/logo/logo-kenhk.png" alt="Logo chính">
+                            </div>
+                            <div class="upload-actions">
+                                <button type="button">Thay đổi</button>
+                                <button type="button" class="danger-text">Xóa</button>
+                            </div>
+                        </article>
+                        <article class="upload-item">
+                            <h3>Favicon</h3>
+                            <p>Kích thước khuyến nghị: 32x32px</p>
+                            <div class="logo-preview square">
+                                <img src="./images/logo/favion-kenhk.png" alt="Favicon">
+                            </div>
+                            <div class="upload-actions">
+                                <button type="button">Thay đổi</button>
+                                <button type="button" class="danger-text">Xóa</button>
+                            </div>
+                        </article>
+                        <article class="upload-item">
+                            <h3>Logo khi cuộn</h3>
+                            <p>Logo hiển thị khi thanh header cuộn</p>
+                            <div class="logo-preview wide">
+                                <img src="./images/logo/logo-kenhk.png" alt="Logo khi cuộn">
+                            </div>
+                            <div class="upload-actions">
+                                <button type="button">Thay đổi</button>
+                                <button type="button" class="danger-text">Xóa</button>
+                            </div>
+                        </article>
+                    </div>
+                </section>
+
+                <section class="setting-card full-card background-card">
+                    <div>
+                        <div class="card-head">
+                            <h2>Background</h2>
+                            <p>Thiết lập nền cho website</p>
+                        </div>
+
+                        <div class="background-form">
+                            <div>
+                                <p class="control-label">Kiểu nền</p>
+                                <div class="radio-row">
+                                    <label>
+                                        <input type="radio" name="background" checked>
+                                        <span>Màu đơn</span>
+                                    </label>
+                                    <label>
+                                        <input type="radio" name="background">
+                                        <span>Gradient</span>
+                                    </label>
+                                    <label>
+                                        <input type="radio" name="background">
+                                        <span>Hình ảnh</span>
+                                    </label>
+                                </div>
+                            </div>
+
+                            <label class="color-field compact">
+                                <span>Màu nền</span>
+                                <span class="color-input">
+                                    <input value="#F8FAFC" aria-label="Màu nền">
+                                    <i style="--swatch:#f8fafc"></i>
+                                </span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="background-preview" aria-label="Xem trước background">
+                        <span>Xem trước</span>
+                        <div class="preview-browser">
+                            <i>K</i>
+                            <b></b>
+                            <em></em>
+                            <strong></strong>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="setting-card full-card">
+                    <div class="card-head">
+                        <h2>Layout</h2>
+                        <p>Cấu hình bố cục tổng thể của website</p>
+                    </div>
+                    <div class="layout-grid">
+                        <label class="select-field">
+                            <span>Chiều rộng container</span>
+                            <select>
+                                <option>1200px (Mặc định)</option>
+                                <option>1320px</option>
+                                <option>1440px</option>
+                            </select>
+                        </label>
+                        <label class="select-field">
+                            <span>Khoảng cách section</span>
+                            <select>
+                                <option>Rộng</option>
+                                <option>Vừa</option>
+                                <option>Hẹp</option>
+                            </select>
+                        </label>
+                        <label class="select-field">
+                            <span>Sidebar</span>
+                            <select>
+                                <option>Bên phải</option>
+                                <option>Bên trái</option>
+                                <option>Ẩn</option>
+                            </select>
+                        </label>
+                        <div class="toggle-field">
+                            <span>Hiển thị nút back to top</span>
+                            <div class="toggle-line">
+                                <button class="switch is-on" type="button"
+                                    aria-label="Hiển thị nút back to top"></button>
+                                <span>Bật</span>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <div class="settings-grid bottom-grid">
+                    <section class="setting-card other-card">
+                        <div class="card-head">
+                            <h2>Cài đặt khác</h2>
+                        </div>
+                        <div class="other-grid">
+                            <div class="toggle-line">
+                                <span>Hiển thị preloader</span>
+                                <button class="switch is-on" type="button" aria-label="Hiển thị preloader"></button>
+                                <small>Bật</small>
+                            </div>
+                            <div class="toggle-line">
+                                <span>Hiển thị language switcher</span>
+                                <button class="switch is-on" type="button"
+                                    aria-label="Hiển thị language switcher"></button>
+                                <small>Bật</small>
+                            </div>
+                            <div class="toggle-line">
+                                <span>Hiển thị tìm kiếm</span>
+                                <button class="switch is-on" type="button" aria-label="Hiển thị tìm kiếm"></button>
+                                <small>Bật</small>
+                            </div>
+                            <div class="toggle-line">
+                                <span>Hiển thị thông báo</span>
+                                <button class="switch is-on" type="button" aria-label="Hiển thị thông báo"></button>
+                                <small>Bật</small>
+                            </div>
+                            <div class="toggle-line">
+                                <span>Hiển thị chế độ tối</span>
+                                <button class="switch is-on" type="button" aria-label="Hiển thị chế độ tối"></button>
+                                <small>Bật</small>
+                            </div>
+                            <div class="toggle-line">
+                                <span>Chế độ bảo trì</span>
+                                <button class="switch" type="button" aria-label="Chế độ bảo trì"></button>
+                                <small>Tắt</small>
+                            </div>
+                        </div>
+                    </section>
+
+                    <section class="setting-card support-card">
+                        <div class="card-head">
+                            <h2>Cần hỗ trợ?</h2>
+                            <p>Nếu bạn cần hỗ trợ tùy chỉnh theme, đừng ngần ngại liên hệ với đội ngũ của chúng tôi.</p>
+                        </div>
+                        <a href="#" class="support-link">
+                            <ion-icon name="mail-unread-outline"></ion-icon>
+                            Liên hệ hỗ trợ
+                        </a>
+                        <svg class="support-illustration" viewBox="0 0 210 150" aria-hidden="true">
+                            <path d="M23 122C41 88 65 67 95 62C132 55 164 70 191 107V140H23V122Z" fill="#EEF5FF" />
+                            <path d="M105 44L169 78V132H42V78L105 44Z" fill="#4F46E5" />
+                            <path d="M47 81L105 116L164 81V132H47V81Z" fill="#2563EB" />
+                            <path d="M47 132L91 98L105 116L119 98L164 132H47Z" fill="#6D35FF" />
+                            <path d="M69 22H142L153 101H58L69 22Z" fill="#FFFFFF" />
+                            <path d="M76 39H132" stroke="#BFD4FF" stroke-width="7" stroke-linecap="round" />
+                            <path d="M79 58H139" stroke="#D7E3FF" stroke-width="6" stroke-linecap="round" />
+                            <path d="M82 76H126" stroke="#D7E3FF" stroke-width="6" stroke-linecap="round" />
+                            <path d="M48 132L92 98L105 116L118 98L162 132H48Z" fill="#1D8BFF" opacity=".72" />
+                            <circle cx="169" cy="43" r="5" fill="#B946F5" opacity=".35" />
+                            <circle cx="38" cy="53" r="4" fill="#6D35FF" opacity=".18" />
+                            <path d="M179 61L184 66L179 71L174 66L179 61Z" fill="#6D35FF" opacity=".22" />
+                            <path d="M27 85L32 90L27 95L22 90L27 85Z" fill="#B946F5" opacity=".2" />
+                        </svg>
+                    </section>
+                </div>
+
+                <section class="setting-card reset-card">
+                    <div>
+                        <h2>Đặt lại theme</h2>
+                        <p>Khôi phục tất cả cài đặt về mặc định ban đầu. Hành động này không thể hoàn tác.</p>
+                    </div>
+                    <button class="danger-action" type="button">Đặt lại về mặc định</button>
+                </section>
+            </section>
+
+            <footer class="admin-footer">
+                <span>© 2024 Kênh K. All rights reserved.</span>
+                <span>Phiên bản 1.0.0</span>
+            </footer>
+        </main>
+    </div>
+
+    <script src="js/admin-theme-setting.js"></script>
+</body>
+
+</html>

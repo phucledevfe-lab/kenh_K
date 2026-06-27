@@ -1,0 +1,721 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kênh K - cập nhật tin tức về các chủ đề công nghệ hiện đại</title>
+    <link rel="icon" href="./images/logo/favion-kenhk.png">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="css/home.css">
+    <script type="module" src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.js"></script>
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+
+            <a href="/" class="logo" aria-label="Kênh K - Trang chủ">
+                <img src="./images/logo/logo-kenhk.png" alt="logo" srcset="">
+            </a>
+
+            <nav class="main-nav" id="mainNav" aria-label="Điều hướng chính">
+                <form class="search-box mobile-search" role="search" autocomplete="off">
+                    <input type="search" name="q" placeholder="Tìm kiếm bài viết..." aria-label="Tìm kiếm bài viết"
+                        autocomplete="off" autocapitalize="none" spellcheck="false">
+                    <button type="submit" aria-label="Tìm kiếm">
+                        <ion-icon name="search-outline"></ion-icon>
+                    </button>
+                </form>
+
+                <ul>
+                    <li><a href="#">AI</a></li>
+                    <li><a href="#">Công nghệ</a></li>
+                    <li><a href="#">Marketing</a></li>
+                    <li><a href="#">Ecommerce</a></li>
+                    <li><a href="#">Startup</a></li>
+                    <li><a href="#">Xu hướng</a></li>
+                    <li><a href="#">Video</a></li>
+                    <li><a href="#">Podcast</a></li>
+                    <li class="nav-more">
+                        <button type="button" class="nav-more-toggle" id="moreToggle" aria-expanded="false"
+                            aria-controls="moreMenu">
+                            More
+                            <ion-icon name="chevron-down-outline"></ion-icon>
+                        </button>
+                        <ul class="nav-more-menu" id="moreMenu">
+                            <li><a href="#">TMĐT</a></li>
+                            <li><a href="#">Case Study</a></li>
+                            <li><a href="#">Sự kiện</a></li>
+                            <li><a href="#">Báo cáo &amp; Tài nguyên</a></li>
+                            <li><a href="#">Newsletter</a></li>
+                        </ul>
+                    </li>
+                </ul>
+                <a href="#" class="btn-cta nav-cta">Đăng ký ngay</a>
+            </nav>
+
+            <div class="header-actions">
+                <div class="search-wrap">
+                    <button type="button" class="action-icon-btn search-toggle" id="searchToggle" aria-label="Tìm kiếm"
+                        aria-expanded="false" aria-controls="searchPanel">
+                        <ion-icon name="search-outline"></ion-icon>
+                    </button>
+
+                    <div class="search-panel" id="searchPanel">
+                        <div class="search-panel-inner">
+                            <form class="search-form" role="search" autocomplete="off">
+                                <ion-icon name="search-outline"></ion-icon>
+                                <input type="search" id="searchInput" name="q" placeholder="Tìm kiếm bài viết..."
+                                    autocomplete="off" autocapitalize="none" spellcheck="false">
+                            </form>
+                            <button type="button" class="search-panel-close" id="searchPanelClose"
+                                aria-label="Đóng tìm kiếm">
+                                <ion-icon name="close-outline"></ion-icon>
+                            </button>
+                        </div>
+                        <div class="search-results">
+                            <p class="search-results-label" id="searchResultsLabel">Bài viết mới nhất</p>
+                            <ul class="search-suggestions" id="searchSuggestions">
+                                <li class="search-item"
+                                    data-title="AI tạo sinh: Cuộc đua công cụ định hình lại cách doanh nghiệp vận hành">
+                                    <a href="#">
+                                        <span class="search-thumb"><img src="https://picsum.photos/seed/kenhk-s1/120/68"
+                                                alt="" loading="lazy"></span>
+                                        <span class="search-item-body">
+                                            <span class="tag-text tag-text--ai">AI</span>
+                                            <span class="search-item-title">AI tạo sinh: Cuộc đua công cụ định hình lại
+                                                cách doanh nghiệp vận hành</span>
+                                            <span class="search-item-meta"><ion-icon name="time-outline"></ion-icon>6
+                                                phút đọc</span>
+                                        </span>
+                                    </a>
+                                </li>
+                                <li class="search-item"
+                                    data-title="Performance Marketing 2026: Tối ưu ROAS trong kỷ nguyên tự động hóa">
+                                    <a href="#">
+                                        <span class="search-thumb"><img src="https://picsum.photos/seed/kenhk-s2/120/68"
+                                                alt="" loading="lazy"></span>
+                                        <span class="search-item-body">
+                                            <span class="tag-text tag-text--marketing">MARKETING</span>
+                                            <span class="search-item-title">Performance Marketing 2026: Tối ưu ROAS
+                                                trong kỷ nguyên tự động hóa</span>
+                                            <span class="search-item-meta"><ion-icon name="time-outline"></ion-icon>7
+                                                phút đọc</span>
+                                        </span>
+                                    </a>
+                                </li>
+                                <li class="search-item"
+                                    data-title="TikTok Shop tăng trưởng 300%: Cơ hội và cách bán hàng hiệu quả">
+                                    <a href="#">
+                                        <span class="search-thumb"><img src="https://picsum.photos/seed/kenhk-s3/120/68"
+                                                alt="" loading="lazy"></span>
+                                        <span class="search-item-body">
+                                            <span class="tag-text tag-text--tmdt">TMĐT</span>
+                                            <span class="search-item-title">TikTok Shop tăng trưởng 300%: Cơ hội &amp;
+                                                cách bán hàng hiệu quả</span>
+                                            <span class="search-item-meta"><ion-icon name="time-outline"></ion-icon>6
+                                                phút đọc</span>
+                                        </span>
+                                    </a>
+                                </li>
+                                <li class="search-item"
+                                    data-title="Startup Việt và xu hướng thương mại điện tử tại Đông Nam Á">
+                                    <a href="#">
+                                        <span class="search-thumb"><img src="https://picsum.photos/seed/kenhk-s4/120/68"
+                                                alt="" loading="lazy"></span>
+                                        <span class="search-item-body">
+                                            <span class="tag-text tag-text--startup">STARTUP</span>
+                                            <span class="search-item-title">Startup Việt &amp; xu hướng thương mại điện
+                                                tử tại Đông Nam Á</span>
+                                            <span class="search-item-meta"><ion-icon name="time-outline"></ion-icon>5
+                                                phút đọc</span>
+                                        </span>
+                                    </a>
+                                </li>
+                            </ul>
+                            <p class="search-empty" id="searchEmpty" hidden>Không tìm thấy bài viết phù hợp.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <button type="button" class="action-icon-btn" id="themeToggle" aria-label="Chuyển giao diện sáng/tối"
+                    aria-pressed="false">
+                    <ion-icon name="moon-outline"></ion-icon>
+                </button>
+
+                <a href="#" class="btn-cta">Đăng ký ngay</a>
+
+                <button type="button" class="menu-toggle" id="menuToggle" aria-label="Mở menu" aria-expanded="false"
+                    aria-controls="mainNav">
+                    <ion-icon name="menu-outline"></ion-icon>
+                </button>
+            </div>
+
+        </div>
+    </header>
+
+    <main>
+
+        <h1 class="sr-only">Kênh K – Cập nhật tin tức công nghệ, marketing và thương mại điện tử</h1>
+
+        <section class="hero container reveal">
+            <article class="hero-feature" id="heroSlider">
+                <div class="hero-track" id="heroTrack">
+                    <div class="hero-slide">
+                        <img class="hero-img" src="https://picsum.photos/seed/kenhk-hero1/1280/720" alt=""
+                            loading="lazy">
+                        <span class="hero-badges">
+                            <span class="badge badge--hot">NỔI BẬT</span>
+                            <span class="badge badge--cong-nghe">CÔNG NGHỆ</span>
+                        </span>
+                        <div class="hero-content">
+                            <span class="hero-date"><ion-icon name="calendar-outline"></ion-icon>28/05/2026</span>
+                            <h3 class="hero-title"><a href="#">AI &amp; Tăng trưởng số: 7 xu hướng thay đổi cuộc chơi
+                                    thương mại điện tử năm 2026</a></h3>
+                            <p class="hero-excerpt">Từ cá nhân hóa bằng AI đến social commerce bùng nổ, báo cáo mới nhất
+                                từ Kênh K phân tích các xu hướng sẽ định hình tăng trưởng doanh nghiệp trong kỷ nguyên
+                                số.</p>
+                            <div class="hero-meta">
+                                <span class="author">
+                                    <span class="avatar"><img src="https://i.pravatar.cc/80?img=12" alt=""></span>
+                                    <span class="author-name">Nguyễn Minh Anh</span>
+                                </span>
+                                <span class="dot-sep" aria-hidden="true"></span>
+                                <span class="read-time"><ion-icon name="time-outline"></ion-icon>8 phút đọc</span>
+                                <a href="#" class="btn btn--cta hero-read">Đọc ngay <ion-icon
+                                        name="arrow-forward-outline"></ion-icon></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="hero-slide">
+                        <img class="hero-img" src="https://picsum.photos/seed/kenhk-hero2/1280/720" alt=""
+                            loading="lazy">
+                        <span class="hero-badges">
+                            <span class="badge badge--hot">NỔI BẬT</span>
+                            <span class="badge badge--marketing">MARKETING</span>
+                        </span>
+                        <div class="hero-content">
+                            <span class="hero-date"><ion-icon name="calendar-outline"></ion-icon>26/05/2026</span>
+                            <h3 class="hero-title"><a href="#">Performance Marketing 2026: Tối ưu ROAS trong kỷ nguyên
+                                    tự động hóa</a></h3>
+                            <p class="hero-excerpt">Khi chi phí quảng cáo tăng cao, các thương hiệu dịch chuyển sang
+                                chiến lược dữ liệu và AI để tối ưu hiệu suất từng đồng ngân sách marketing.</p>
+                            <div class="hero-meta">
+                                <span class="author">
+                                    <span class="avatar"><img src="https://i.pravatar.cc/80?img=47" alt=""></span>
+                                    <span class="author-name">Trần Thu Hà</span>
+                                </span>
+                                <span class="dot-sep" aria-hidden="true"></span>
+                                <span class="read-time"><ion-icon name="time-outline"></ion-icon>7 phút đọc</span>
+                                <a href="#" class="btn btn--cta hero-read">Đọc ngay <ion-icon
+                                        name="arrow-forward-outline"></ion-icon></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="hero-slide">
+                        <img class="hero-img" src="https://picsum.photos/seed/kenhk-hero3/1280/720" alt=""
+                            loading="lazy">
+                        <span class="hero-badges">
+                            <span class="badge badge--hot">NỔI BẬT</span>
+                            <span class="badge badge--ai">AI</span>
+                        </span>
+                        <div class="hero-content">
+                            <span class="hero-date"><ion-icon name="calendar-outline"></ion-icon>24/05/2026</span>
+                            <h3 class="hero-title"><a href="#">AI tạo sinh: Cuộc đua công cụ định hình lại cách doanh
+                                    nghiệp vận hành</a></h3>
+                            <p class="hero-excerpt">Từ tạo nội dung đến phân tích dữ liệu, AI tạo sinh đang trở thành
+                                trợ lý không thể thiếu của mọi đội ngũ doanh nghiệp trong năm 2026.</p>
+                            <div class="hero-meta">
+                                <span class="author">
+                                    <span class="avatar"><img src="https://i.pravatar.cc/80?img=33" alt=""></span>
+                                    <span class="author-name">Lê Quốc Bảo</span>
+                                </span>
+                                <span class="dot-sep" aria-hidden="true"></span>
+                                <span class="read-time"><ion-icon name="time-outline"></ion-icon>6 phút đọc</span>
+                                <a href="#" class="btn btn--cta hero-read">Đọc ngay <ion-icon
+                                        name="arrow-forward-outline"></ion-icon></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <button type="button" class="hero-nav hero-prev" id="heroPrev" aria-label="Bài viết trước">
+                    <ion-icon name="chevron-back-outline"></ion-icon>
+                </button>
+                <button type="button" class="hero-nav hero-next" id="heroNext" aria-label="Bài viết tiếp theo">
+                    <ion-icon name="chevron-forward-outline"></ion-icon>
+                </button>
+            </article>
+
+            <aside class="trending">
+                <div class="section-head section-head--inline">
+                    <h2 class="section-title"><ion-icon name="flame" class="ico-flame"></ion-icon> XU HƯỚNG</h2>
+                    <a href="#" class="see-all">Xem tất cả <ion-icon name="chevron-forward-outline"></ion-icon></a>
+                </div>
+                <ul class="trending-list">
+                    <li class="trending-item">
+                        <a href="#">
+                            <span class="trending-thumb">
+                                <img src="https://picsum.photos/seed/kenhk-tr1/200/200" alt="" loading="lazy">
+                                <span class="trending-rank">1</span>
+                            </span>
+                            <span class="trending-content">
+                                <span class="tag-text tag-text--ai">AI</span>
+                                <span class="trending-title">Top 10 công cụ AI giúp marketer tối ưu hiệu suất trong
+                                    2026</span>
+                                <span class="trending-meta"><span><ion-icon name="time-outline"></ion-icon>6 phút
+                                        đọc</span><span><ion-icon name="eye-outline"></ion-icon>12.4K</span></span>
+                            </span>
+                        </a>
+                    </li>
+                    <li class="trending-item">
+                        <a href="#">
+                            <span class="trending-thumb">
+                                <img src="https://picsum.photos/seed/kenhk-tr2/200/200" alt="" loading="lazy">
+                                <span class="trending-rank">2</span>
+                            </span>
+                            <span class="trending-content">
+                                <span class="tag-text tag-text--marketing">MARKETING</span>
+                                <span class="trending-title">Chiến lược Social Media 2026: Nội dung ngắn, cá nhân hóa và
+                                    cộng đồng</span>
+                                <span class="trending-meta"><span><ion-icon name="time-outline"></ion-icon>7 phút
+                                        đọc</span><span><ion-icon name="eye-outline"></ion-icon>8.7K</span></span>
+                            </span>
+                        </a>
+                    </li>
+                    <li class="trending-item">
+                        <a href="#">
+                            <span class="trending-thumb">
+                                <img src="https://picsum.photos/seed/kenhk-tr3/200/200" alt="" loading="lazy">
+                                <span class="trending-rank">3</span>
+                            </span>
+                            <span class="trending-content">
+                                <span class="tag-text tag-text--tmdt">TMĐT</span>
+                                <span class="trending-title">TikTok Shop tăng trưởng 300%: Cơ hội &amp; cách bán hàng
+                                    hiệu quả</span>
+                                <span class="trending-meta"><span><ion-icon name="time-outline"></ion-icon>6 phút
+                                        đọc</span><span><ion-icon name="eye-outline"></ion-icon>9.1K</span></span>
+                            </span>
+                        </a>
+                    </li>
+                    <li class="trending-item">
+                        <a href="#">
+                            <span class="trending-thumb">
+                                <img src="https://picsum.photos/seed/kenhk-tr4/200/200" alt="" loading="lazy">
+                                <span class="trending-rank">4</span>
+                            </span>
+                            <span class="trending-content">
+                                <span class="tag-text tag-text--startup">STARTUP</span>
+                                <span class="trending-title">Startup Việt &amp; xu hướng thương mại điện tử tại Đông Nam
+                                    Á</span>
+                                <span class="trending-meta"><span><ion-icon name="time-outline"></ion-icon>5 phút
+                                        đọc</span><span><ion-icon name="eye-outline"></ion-icon>6.3K</span></span>
+                            </span>
+                        </a>
+                    </li>
+                </ul>
+            </aside>
+        </section>
+
+        <section class="topics container reveal">
+            <span class="topics-label">
+                <span class="topics-label-icon"><ion-icon name="trending-up-outline"></ion-icon></span>
+                <span class="topics-label-text">Chủ đề<br>thịnh hành</span>
+            </span>
+            <ul class="topics-list" id="topicsList">
+                <li><a href="#" class="pill">#AI2026</a></li>
+                <li><a href="#" class="pill">#TikTokShop</a></li>
+                <li><a href="#" class="pill">#SEO</a></li>
+                <li><a href="#" class="pill">#PerformanceMarketing</a></li>
+                <li><a href="#" class="pill">#MarTech</a></li>
+                <li><a href="#" class="pill">#Startup</a></li>
+                <li><a href="#" class="pill">#SocialCommerce</a></li>
+                <li class="topic-extra"><a href="#" class="pill">#Ecommerce</a></li>
+                <li class="topic-extra"><a href="#" class="pill">#ChuyểnĐổiSố</a></li>
+                <li class="topic-extra"><a href="#" class="pill">#GrowthHacking</a></li>
+            </ul>
+            <button type="button" class="topics-more" id="topicsMore" aria-expanded="false">
+                Xem thêm <ion-icon name="chevron-down-outline"></ion-icon>
+            </button>
+        </section>
+
+        <section class="categories container">
+            <div class="cat-grid">
+
+                <article class="cat-card reveal">
+                    <header class="cat-card-head">
+                        <span class="cat-icon cat-icon--cong-nghe"><ion-icon name="settings-outline"></ion-icon></span>
+                        <h2>Công nghệ</h2>
+                    </header>
+                    <a href="#" class="cat-feature">
+                        <span class="media cat-feature-media"><img src="https://picsum.photos/seed/kenhk-tech/520/320"
+                                alt="" loading="lazy"><span class="media-shine"></span></span>
+                        <h3>Cloud Computing 2026: Xu hướng và cơ hội cho doanh nghiệp</h3>
+                    </a>
+                    <ul class="cat-list">
+                        <li><a href="#"><span class="cat-thumb media"><img
+                                        src="https://picsum.photos/seed/kenhk-tech-1/140/120" alt=""
+                                        loading="lazy"></span><span>An ninh mạng: 5 mối đe dọa lớn nhất năm
+                                    2026</span></a></li>
+                        <li><a href="#"><span class="cat-thumb media"><img
+                                        src="https://picsum.photos/seed/kenhk-tech-2/140/120" alt=""
+                                        loading="lazy"></span><span>5G &amp; IoT: Ứng dụng thực tiễn cho doanh
+                                    nghiệp</span></a></li>
+                    </ul>
+                </article>
+
+                <article class="cat-card reveal">
+                    <header class="cat-card-head">
+                        <span class="cat-icon cat-icon--marketing"><ion-icon name="megaphone-outline"></ion-icon></span>
+                        <h2>Marketing</h2>
+                    </header>
+                    <a href="#" class="cat-feature">
+                        <span class="media cat-feature-media"><img src="https://picsum.photos/seed/kenhk-mkt/520/320"
+                                alt="" loading="lazy"><span class="media-shine"></span></span>
+                        <h3>Performance Marketing 2026: Tối ưu ROAS trong kỷ nguyên AI</h3>
+                    </a>
+                    <ul class="cat-list">
+                        <li><a href="#"><span class="cat-thumb media"><img
+                                        src="https://picsum.photos/seed/kenhk-mkt-1/140/120" alt=""
+                                        loading="lazy"></span><span>SEO 2026: Google thay đổi, chiến lược nào hiệu
+                                    quả?</span></a></li>
+                        <li><a href="#"><span class="cat-thumb media"><img
+                                        src="https://picsum.photos/seed/kenhk-mkt-2/140/120" alt=""
+                                        loading="lazy"></span><span>Email Marketing: Cách tăng tỷ lệ mở và chuyển
+                                    đổi</span></a></li>
+                    </ul>
+                </article>
+
+                <article class="cat-card reveal">
+                    <header class="cat-card-head">
+                        <span class="cat-icon cat-icon--tmdt"><ion-icon name="cart-outline"></ion-icon></span>
+                        <h2>TMĐT</h2>
+                    </header>
+                    <a href="#" class="cat-feature">
+                        <span class="media cat-feature-media"><img src="https://picsum.photos/seed/kenhk-tmdt/520/320"
+                                alt="" loading="lazy"><span class="media-shine"></span></span>
+                        <h3>Cross-border eCommerce: Bán hàng toàn cầu dễ hơn bao giờ</h3>
+                    </a>
+                    <ul class="cat-list">
+                        <li><a href="#"><span class="cat-thumb media"><img
+                                        src="https://picsum.photos/seed/kenhk-tmdt-1/140/120" alt=""
+                                        loading="lazy"></span><span>Tối ưu trải nghiệm khách hàng: Từ site đến hậu
+                                    mãi</span></a></li>
+                        <li><a href="#"><span class="cat-thumb media"><img
+                                        src="https://picsum.photos/seed/kenhk-tmdt-2/140/120" alt=""
+                                        loading="lazy"></span><span>Thanh toán quốc tế: Giải pháp cho doanh nghiệp
+                                    Việt</span></a></li>
+                    </ul>
+                </article>
+
+                <article class="cat-card reveal">
+                    <header class="cat-card-head">
+                        <span class="cat-icon cat-icon--ai"><ion-icon name="sparkles-outline"></ion-icon></span>
+                        <h2>AI</h2>
+                    </header>
+                    <a href="#" class="cat-feature">
+                        <span class="media cat-feature-media"><img src="https://picsum.photos/seed/kenhk-ai/520/320"
+                                alt="" loading="lazy"><span class="media-shine"></span></span>
+                        <h3>AI ứng dụng trong doanh nghiệp: Từ tự động hóa đến insights</h3>
+                    </a>
+                    <ul class="cat-list">
+                        <li><a href="#"><span class="cat-thumb media"><img
+                                        src="https://picsum.photos/seed/kenhk-ai-1/140/120" alt=""
+                                        loading="lazy"></span><span>ChatGPT cho doanh nghiệp: Ứng dụng thực
+                                    chiến</span></a></li>
+                        <li><a href="#"><span class="cat-thumb media"><img
+                                        src="https://picsum.photos/seed/kenhk-ai-2/140/120" alt=""
+                                        loading="lazy"></span><span>AI dự đoán hành vi khách hàng: Cá nhân hóa ở cấp độ
+                                    mới</span></a></li>
+                    </ul>
+                </article>
+
+                <article class="cat-card reveal">
+                    <header class="cat-card-head">
+                        <span class="cat-icon cat-icon--startup"><ion-icon name="rocket-outline"></ion-icon></span>
+                        <h2>Startup</h2>
+                    </header>
+                    <a href="#" class="cat-feature">
+                        <span class="media cat-feature-media"><img
+                                src="https://picsum.photos/seed/kenhk-startup/520/320" alt="" loading="lazy"><span
+                                class="media-shine"></span></span>
+                        <h3>Gọi vốn 2026: Nhà đầu tư tìm gì ở startup Việt?</h3>
+                    </a>
+                    <ul class="cat-list">
+                        <li><a href="#"><span class="cat-thumb media"><img
+                                        src="https://picsum.photos/seed/kenhk-startup-1/140/120" alt=""
+                                        loading="lazy"></span><span>Product-Market Fit: Làm sao để tìm đúng thị
+                                    trường?</span></a></li>
+                        <li><a href="#"><span class="cat-thumb media"><img
+                                        src="https://picsum.photos/seed/kenhk-startup-2/140/120" alt=""
+                                        loading="lazy"></span><span>Xây dựng đội ngũ tinh gọn, hiệu quả và bền
+                                    vững</span></a></li>
+                    </ul>
+                </article>
+
+            </div>
+        </section>
+
+        <section class="container reveal">
+            <div class="person">
+                <canvas class="person-circuit" id="personCircuit" aria-hidden="true"></canvas>
+                <div class="person-intro">
+                    <span class="eyebrow"><ion-icon name="star"></ion-icon> GƯƠNG MẶT NỔI BẬT</span>
+                    <h2 class="person-name">Nguyễn Hà Đông</h2>
+                    <p class="person-role">Founder &amp; CEO – Haravan</p>
+                    <p class="person-bio">Hơn 12 năm đồng hành cùng doanh nghiệp Việt chuyển đổi số thương mại điện tử.
+                        Từ khởi nghiệp đến nền tảng giúp hơn 50.000+ doanh nghiệp tăng trưởng bền vững.</p>
+                    <a href="#" class="btn btn--primary">Xem hồ sơ</a>
+                </div>
+                <figure class="person-portrait">
+                    <img src="./images/author/businessman-cutout.png" alt="Nguyễn Hà Đông" loading="lazy">
+                </figure>
+                <ul class="person-articles">
+                    <li>
+                        <a href="#" class="mini-card">
+                            <span class="media mini-card-media"><img
+                                    src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=520&q=80"
+                                    alt="" loading="lazy"><span class="media-shine"></span></span>
+                            <span class="tag tag--marketing">PHỎNG VẤN</span>
+                            <span class="mini-card-title">Bài học tăng trưởng từ Haravan: Tập trung vào giá trị
+                                thật</span>
+                            <span class="mini-card-meta"><ion-icon name="time-outline"></ion-icon>6 phút đọc</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" class="mini-card">
+                            <span class="media mini-card-media"><img
+                                    src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=520&q=80"
+                                    alt="" loading="lazy"><span class="media-shine"></span></span>
+                            <span class="tag tag--ai">CHIẾN LƯỢC</span>
+                            <span class="mini-card-title">3 chiến lược giúp Haravan mở rộng thị trường SEA thành
+                                công</span>
+                            <span class="mini-card-meta"><ion-icon name="time-outline"></ion-icon>7 phút đọc</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" class="mini-card">
+                            <span class="media mini-card-media"><img
+                                    src="https://images.unsplash.com/photo-1517976487492-5750f3195933?auto=format&fit=crop&w=520&q=80"
+                                    alt="" loading="lazy"><span class="media-shine"></span></span>
+                            <span class="tag tag--startup">GÓC NHÌN</span>
+                            <span class="mini-card-title">Tương lai TMĐT Việt: Cơ hội và thách thức trong 5 năm
+                                tới</span>
+                            <span class="mini-card-meta"><ion-icon name="time-outline"></ion-icon>6 phút đọc</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="videos container">
+            <div class="section-head section-head--inline">
+                <h2 class="section-title"><span class="ico-badge ico-badge--play"><ion-icon
+                            name="play"></ion-icon></span> VIDEO NỔI BẬT</h2>
+                <a href="#" class="see-all">Xem tất cả video <ion-icon name="chevron-forward-outline"></ion-icon></a>
+            </div>
+            <div class="video-grid">
+                <article class="video-card reveal">
+                    <a href="#" class="video-thumb media">
+                        <img src="https://picsum.photos/seed/kenhk-v1/420/260" alt="" loading="lazy">
+                        <span class="video-duration">10:24</span>
+                        <span class="video-play"><ion-icon name="play"></ion-icon></span>
+                    </a>
+                    <h3>AI Tools 2026: Top công cụ đáng dùng cho marketer</h3>
+                </article>
+                <article class="video-card reveal">
+                    <a href="#" class="video-thumb media">
+                        <img src="https://picsum.photos/seed/kenhk-v2/420/260" alt="" loading="lazy">
+                        <span class="video-duration">08:15</span>
+                        <span class="video-play"><ion-icon name="play"></ion-icon></span>
+                    </a>
+                    <h3>TikTok Shop: Hướng dẫn bán hàng A-Z</h3>
+                </article>
+                <article class="video-card reveal">
+                    <a href="#" class="video-thumb media">
+                        <img src="https://picsum.photos/seed/kenhk-v3/420/260" alt="" loading="lazy">
+                        <span class="video-duration">12:09</span>
+                        <span class="video-play"><ion-icon name="play"></ion-icon></span>
+                    </a>
+                    <h3>SEO 2026: Chiến lược lên top bền vững</h3>
+                </article>
+                <article class="video-card reveal">
+                    <a href="#" class="video-thumb media">
+                        <img src="https://picsum.photos/seed/kenhk-v4/420/260" alt="" loading="lazy">
+                        <span class="video-duration">09:37</span>
+                        <span class="video-play"><ion-icon name="play"></ion-icon></span>
+                    </a>
+                    <h3>Tối ưu Conversion Rate: 7 yếu tố quan trọng</h3>
+                </article>
+                <article class="video-card reveal">
+                    <a href="#" class="video-thumb media">
+                        <img src="https://picsum.photos/seed/kenhk-v5/420/260" alt="" loading="lazy">
+                        <span class="video-duration">07:42</span>
+                        <span class="video-play"><ion-icon name="play"></ion-icon></span>
+                    </a>
+                    <h3>Cross-border eCommerce: Bán hàng quốc tế</h3>
+                </article>
+                <article class="video-card reveal">
+                    <a href="#" class="video-thumb media">
+                        <img src="https://picsum.photos/seed/kenhk-v6/420/260" alt="" loading="lazy">
+                        <span class="video-duration">11:18</span>
+                        <span class="video-play"><ion-icon name="play"></ion-icon></span>
+                    </a>
+                    <h3>Startup gọi vốn thành công: Kinh nghiệm thực chiến</h3>
+                </article>
+            </div>
+        </section>
+
+        <section class="reports container">
+            <div class="section-head section-head--inline">
+                <h2 class="section-title"><span class="ico-badge ico-badge--report"><ion-icon
+                            name="document-text"></ion-icon></span> BÁO CÁO &amp; TÀI NGUYÊN</h2>
+                <a href="#" class="see-all">Xem tất cả tài nguyên <ion-icon
+                        name="chevron-forward-outline"></ion-icon></a>
+            </div>
+            <div class="report-grid">
+                <article class="report-card reveal">
+                    <canvas class="report-icon report-icon--tmdt" width="96" height="116" aria-label="PDF"></canvas>
+                    <h3>Báo cáo TMĐT Việt Nam 2026</h3>
+                    <p>Toàn cảnh thị trường &amp; xu hướng</p>
+                    <span class="report-meta">Báo cáo <span class="report-meta-dot">·</span> 24 trang</span>
+                    <a href="#" class="report-dl">Tải xuống <ion-icon name="download-outline"></ion-icon></a>
+                </article>
+                <article class="report-card reveal">
+                    <canvas class="report-icon report-icon--marketing" width="96" height="116"
+                        aria-label="PDF"></canvas>
+                    <h3>Social Media Marketing 2026</h3>
+                    <p>Chiến lược &amp; chỉ số hiệu quả</p>
+                    <span class="report-meta">Ebook <span class="report-meta-dot">·</span> 36 trang</span>
+                    <a href="#" class="report-dl">Tải xuống <ion-icon name="download-outline"></ion-icon></a>
+                </article>
+                <article class="report-card reveal">
+                    <canvas class="report-icon report-icon--ai" width="96" height="116" aria-label="PDF"></canvas>
+                    <h3>AI cho doanh nghiệp</h3>
+                    <p>Ứng dụng &amp; case study thực tế</p>
+                    <span class="report-meta">Ebook <span class="report-meta-dot">·</span> 28 trang</span>
+                    <a href="#" class="report-dl">Tải xuống <ion-icon name="download-outline"></ion-icon></a>
+                </article>
+                <article class="report-card reveal">
+                    <canvas class="report-icon report-icon--startup" width="96" height="116" aria-label="PDF"></canvas>
+                    <h3>Performance Marketing</h3>
+                    <p>KPI, kênh &amp; tối ưu ngân sách</p>
+                    <span class="report-meta">Checklist <span class="report-meta-dot">·</span> 12 trang</span>
+                    <a href="#" class="report-dl">Tải xuống <ion-icon name="download-outline"></ion-icon></a>
+                </article>
+                <article class="report-card reveal">
+                    <canvas class="report-icon report-icon--cong-nghe" width="96" height="116"
+                        aria-label="PDF"></canvas>
+                    <h3>Case Study: Tăng trưởng 300%</h3>
+                    <p>với TikTok Shop</p>
+                    <span class="report-meta">Case Study <span class="report-meta-dot">·</span> 18 trang</span>
+                    <a href="#" class="report-dl">Tải xuống <ion-icon name="download-outline"></ion-icon></a>
+                </article>
+            </div>
+        </section>
+
+        <section class="container reveal">
+            <div class="newsletter">
+                <div class="newsletter-intro">
+                    <span class="newsletter-icon"><ion-icon name="paper-plane-outline"></ion-icon></span>
+                    <div>
+                        <h2>Nhận tin chọn lọc mỗi ngày</h2>
+                        <p>Về công nghệ, marketing &amp; thương mại điện tử</p>
+                    </div>
+                </div>
+                <form class="newsletter-form" novalidate autocomplete="off">
+                    <input type="text" name="newsletter_email" inputmode="email" placeholder="Nhập email của bạn..."
+                        aria-label="Email của bạn" autocomplete="off" autocapitalize="none" spellcheck="false">
+                    <button type="submit" class="btn">Đăng ký ngay</button>
+                </form>
+                <ul class="newsletter-perks">
+                    <li><ion-icon name="reader-outline"></ion-icon><span>Tin chọn lọc<br>mỗi ngày</span></li>
+                    <li><ion-icon name="checkmark-circle-outline"></ion-icon><span>Cam kết<br>Không spam</span></li>
+                    <li><ion-icon name="cash-outline"></ion-icon><span>Miễn phí<br>100%</span></li>
+                </ul>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <div class="footer-brand">
+                <a href="/" class="footer-logo"><img src="./images/logo/logo-kenhk.png" alt="Kênh K"></a>
+                <p>Kênh K là nền tảng nội dung hàng đầu về công nghệ, marketing và thương mại điện tử dành cho doanh
+                    nghiệp và nhà sáng tạo Việt Nam.</p>
+                <ul class="footer-social">
+                    <li><a href="#" aria-label="Facebook"><ion-icon name="logo-facebook"></ion-icon></a></li>
+                    <li><a href="#" aria-label="LinkedIn"><ion-icon name="logo-linkedin"></ion-icon></a></li>
+                    <li><a href="#" aria-label="YouTube"><ion-icon name="logo-youtube"></ion-icon></a></li>
+                    <li><a href="#" aria-label="TikTok"><ion-icon name="logo-tiktok"></ion-icon></a></li>
+                    <li><a href="#" aria-label="RSS"><ion-icon name="logo-rss"></ion-icon></a></li>
+                </ul>
+            </div>
+            <nav class="footer-col" aria-label="Chuyên mục">
+                <h3>Chuyên mục</h3>
+                <ul>
+                    <li><a href="#">Công nghệ</a></li>
+                    <li><a href="#">Marketing</a></li>
+                    <li><a href="#">Thương mại điện tử (TMĐT)</a></li>
+                    <li><a href="#">AI</a></li>
+                    <li><a href="#">Startup</a></li>
+                    <li><a href="#">Case Study</a></li>
+                    <li><a href="#">Video</a></li>
+                </ul>
+            </nav>
+            <nav class="footer-col" aria-label="Tiện ích">
+                <h3>Tiện ích</h3>
+                <ul>
+                    <li><a href="#">Báo cáo &amp; Tài nguyên</a></li>
+                    <li><a href="#">Sự kiện</a></li>
+                    <li><a href="#">Podcast</a></li>
+                    <li><a href="#">Jobs</a></li>
+                    <li><a href="#">Newsletter</a></li>
+                    <li><a href="#">Cộng đồng Kênh K</a></li>
+                </ul>
+            </nav>
+            <nav class="footer-col" aria-label="Về chúng tôi">
+                <h3>Về chúng tôi</h3>
+                <ul>
+                    <li><a href="#">Giới thiệu</a></li>
+                    <li><a href="#">Liên hệ</a></li>
+                    <li><a href="#">Quảng cáo</a></li>
+                    <li><a href="#">Điều khoản sử dụng</a></li>
+                    <li><a href="#">Chính sách bảo mật</a></li>
+                </ul>
+            </nav>
+            <div class="footer-col footer-connect">
+                <h3>Kết nối với chúng tôi</h3>
+                <div class="footer-apps">
+                    <a href="#" class="app-btn" aria-label="Tải trên App Store">
+                        <img class="app-btn-icon" src="./images/footer/app-store.png" alt="" loading="lazy">
+                        <span class="app-btn-label"><small>Tải trên</small>App Store</span>
+                    </a>
+                    <a href="#" class="app-btn" aria-label="Tải trên Google Play">
+                        <img class="app-btn-icon" src="./images/footer/google-play.png" alt="" loading="lazy">
+                        <span class="app-btn-label"><small>Tải trên</small>Google Play</span>
+                    </a>
+                </div>
+                <p class="footer-community-label">Tham gia cộng đồng Kênh K</p>
+                <div class="footer-community">
+                    <span class="avatar"><img src="https://i.pravatar.cc/64?img=1" alt=""></span>
+                    <span class="avatar"><img src="https://i.pravatar.cc/64?img=5" alt=""></span>
+                    <span class="avatar"><img src="https://i.pravatar.cc/64?img=8" alt=""></span>
+                    <span class="avatar"><img src="https://i.pravatar.cc/64?img=15" alt=""></span>
+                    <span class="avatar"><img src="https://i.pravatar.cc/64?img=24" alt=""></span>
+                    <span class="avatar"><img src="https://i.pravatar.cc/64?img=32" alt=""></span>
+                    <span class="avatar avatar--count">+1.2K</span>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">© 2026 Kênh K. All rights reserved.</div>
+        </div>
+    </footer>
+
+    <script src="js/home.js"></script>
+</body>
+
+</html>

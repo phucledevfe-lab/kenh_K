@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Liên hệ | Kênh K</title>
+    <link rel="icon" href="./images/logo/favion-kenhk.png">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="css/home.css">
+    <link rel="stylesheet" href="css/lien-he.css">
+    <script type="module" src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.js"></script>
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+
+            <a href="/" class="logo" aria-label="Kênh K - Trang chủ">
+                <img src="./images/logo/logo-kenhk.png" alt="logo" srcset="">
+            </a>
+
+            <nav class="main-nav" id="mainNav" aria-label="Điều hướng chính">
+                <form class="search-box mobile-search" role="search" autocomplete="off">
+                    <input type="search" name="q" placeholder="Tìm kiếm bài viết..." aria-label="Tìm kiếm bài viết"
+                        autocomplete="off" autocapitalize="none" spellcheck="false">
+                    <button type="submit" aria-label="Tìm kiếm">
+                        <ion-icon name="search-outline"></ion-icon>
+                    </button>
+                </form>
+
+                <ul>
+                    <li><a href="#">AI</a></li>
+                    <li><a href="#">Công nghệ</a></li>
+                    <li><a href="#">Marketing</a></li>
+                    <li><a href="#">Ecommerce</a></li>
+                    <li><a href="#">Startup</a></li>
+                    <li><a href="#">Xu hướng</a></li>
+                    <li><a href="#">Video</a></li>
+                    <li><a href="#">Podcast</a></li>
+                    <li class="nav-more">
+                        <button type="button" class="nav-more-toggle" id="moreToggle" aria-expanded="false"
+                            aria-controls="moreMenu">
+                            More
+                            <ion-icon name="chevron-down-outline"></ion-icon>
+                        </button>
+                        <ul class="nav-more-menu" id="moreMenu">
+                            <li><a href="#">TMĐT</a></li>
+                            <li><a href="#">Case Study</a></li>
+                            <li><a href="#">Sự kiện</a></li>
+                            <li><a href="#">Báo cáo &amp; Tài nguyên</a></li>
+                            <li><a href="#">Newsletter</a></li>
+                        </ul>
+                    </li>
+                </ul>
+                <a href="#" class="btn-cta nav-cta">Đăng ký ngay</a>
+            </nav>
+
+            <div class="header-actions">
+                <div class="search-wrap">
+                    <button type="button" class="action-icon-btn search-toggle" id="searchToggle" aria-label="Tìm kiếm"
+                        aria-expanded="false" aria-controls="searchPanel">
+                        <ion-icon name="search-outline"></ion-icon>
+                    </button>
+
+                    <div class="search-panel" id="searchPanel">
+                        <div class="search-panel-inner">
+                            <form class="search-form" role="search" autocomplete="off">
+                                <ion-icon name="search-outline"></ion-icon>
+                                <input type="search" id="searchInput" name="q" placeholder="Tìm kiếm bài viết..."
+                                    autocomplete="off" autocapitalize="none" spellcheck="false">
+                            </form>
+                            <button type="button" class="search-panel-close" id="searchPanelClose"
+                                aria-label="Đóng tìm kiếm">
+                                <ion-icon name="close-outline"></ion-icon>
+                            </button>
+                        </div>
+                        <div class="search-results">
+                            <p class="search-results-label" id="searchResultsLabel">Bài viết mới nhất</p>
+                            <ul class="search-suggestions" id="searchSuggestions">
+                                <li class="search-item"
+                                    data-title="AI tạo sinh: Cuộc đua công cụ định hình lại cách doanh nghiệp vận hành">
+                                    <a href="#">
+                                        <span class="search-thumb"><img src="https://picsum.photos/seed/kenhk-s1/120/68"
+                                                alt="" loading="lazy"></span>
+                                        <span class="search-item-body">
+                                            <span class="tag-text tag-text--ai">AI</span>
+                                            <span class="search-item-title">AI tạo sinh: Cuộc đua công cụ định hình lại
+                                                cách doanh nghiệp vận hành</span>
+                                            <span class="search-item-meta"><ion-icon name="time-outline"></ion-icon>6
+                                                phút đọc</span>
+                                        </span>
+                                    </a>
+                                </li>
+                                <li class="search-item"
+                                    data-title="Performance Marketing 2026: Tối ưu ROAS trong kỷ nguyên tự động hóa">
+                                    <a href="#">
+                                        <span class="search-thumb"><img src="https://picsum.photos/seed/kenhk-s2/120/68"
+                                                alt="" loading="lazy"></span>
+                                        <span class="search-item-body">
+                                            <span class="tag-text tag-text--marketing">MARKETING</span>
+                                            <span class="search-item-title">Performance Marketing 2026: Tối ưu ROAS
+                                                trong kỷ nguyên tự động hóa</span>
+                                            <span class="search-item-meta"><ion-icon name="time-outline"></ion-icon>7
+                                                phút đọc</span>
+                                        </span>
+                                    </a>
+                                </li>
+                                <li class="search-item"
+                                    data-title="TikTok Shop tăng trưởng 300%: Cơ hội và cách bán hàng hiệu quả">
+                                    <a href="#">
+                                        <span class="search-thumb"><img src="https://picsum.photos/seed/kenhk-s3/120/68"
+                                                alt="" loading="lazy"></span>
+                                        <span class="search-item-body">
+                                            <span class="tag-text tag-text--tmdt">TMĐT</span>
+                                            <span class="search-item-title">TikTok Shop tăng trưởng 300%: Cơ hội &amp;
+                                                cách bán hàng hiệu quả</span>
+                                            <span class="search-item-meta"><ion-icon name="time-outline"></ion-icon>6
+                                                phút đọc</span>
+                                        </span>
+                                    </a>
+                                </li>
+                                <li class="search-item"
+                                    data-title="Startup Việt và xu hướng thương mại điện tử tại Đông Nam Á">
+                                    <a href="#">
+                                        <span class="search-thumb"><img src="https://picsum.photos/seed/kenhk-s4/120/68"
+                                                alt="" loading="lazy"></span>
+                                        <span class="search-item-body">
+                                            <span class="tag-text tag-text--startup">STARTUP</span>
+                                            <span class="search-item-title">Startup Việt &amp; xu hướng thương mại điện
+                                                tử tại Đông Nam Á</span>
+                                            <span class="search-item-meta"><ion-icon name="time-outline"></ion-icon>5
+                                                phút đọc</span>
+                                        </span>
+                                    </a>
+                                </li>
+                            </ul>
+                            <p class="search-empty" id="searchEmpty" hidden>Không tìm thấy bài viết phù hợp.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <button type="button" class="action-icon-btn" id="themeToggle" aria-label="Chuyển giao diện sáng/tối"
+                    aria-pressed="false">
+                    <ion-icon name="moon-outline"></ion-icon>
+                </button>
+
+                <a href="#" class="btn-cta">Đăng ký ngay</a>
+
+                <button type="button" class="menu-toggle" id="menuToggle" aria-label="Mở menu" aria-expanded="false"
+                    aria-controls="mainNav">
+                    <ion-icon name="menu-outline"></ion-icon>
+                </button>
+            </div>
+
+        </div>
+    </header>
+
+    <main class="contact-page">
+        <canvas class="contact-canvas" id="contactCanvas" aria-hidden="true"></canvas>
+
+        <section class="contact-hero container">
+            <div class="contact-hero-copy reveal-contact">
+                <nav class="breadcrumb" aria-label="Breadcrumb">
+                    <a href="/">Trang chủ</a>
+                    <span class="breadcrumb-separator">/</span>
+                    <span class="breadcrumb-current">Liên hệ</span>
+                </nav>
+                <h1>Liên hệ Kênh K <ion-icon name="sparkles"></ion-icon></h1>
+                <p class="contact-lead">Chúng tôi luôn sẵn sàng lắng nghe và hỗ trợ bạn.</p>
+                <p class="contact-desc">Bạn có thể liên hệ với đội ngũ biên tập, hỗ trợ kỹ thuật hoặc hợp tác quảng cáo.
+                    Chúng tôi sẽ phản hồi sớm nhất có thể trong giờ làm việc.</p>
+                <div class="contact-pills">
+                    <span><ion-icon name="sync-circle-outline"></ion-icon>Phản hồi nhanh chóng</span>
+                    <span><ion-icon name="people-outline"></ion-icon>Hỗ trợ tận tâm 24/7</span>
+                </div>
+            </div>
+            <div class="contact-hero-art reveal-contact" data-contact-tilt>
+                <span class="contact-ring contact-ring-one"></span>
+                <span class="contact-ring contact-ring-two"></span>
+                <img src="./images/lien-he/hero.png" alt="Minh họa liên hệ Kênh K">
+            </div>
+        </section>
+
+        <section class="contact-channel-grid container">
+            <article class="contact-channel reveal-contact">
+                <span><ion-icon name="mail-outline"></ion-icon></span>
+                <h2>Email biên tập</h2>
+                <p>Gửi bài viết, góp ý hoặc đề xuất nội dung.</p>
+                <a href="mailto:editor@kenhk.vn">editor@kenhk.vn <ion-icon name="arrow-forward-outline"></ion-icon></a>
+            </article>
+            <article class="contact-channel reveal-contact">
+                <span><ion-icon name="megaphone-outline"></ion-icon></span>
+                <h2>Hợp tác / Quảng cáo</h2>
+                <p>Liên hệ dành cho đối tác và quảng cáo.</p>
+                <a href="mailto:partner@kenhk.vn">partner@kenhk.vn <ion-icon
+                        name="arrow-forward-outline"></ion-icon></a>
+            </article>
+            <article class="contact-channel reveal-contact">
+                <span><ion-icon name="headset-outline"></ion-icon></span>
+                <h2>Hotline hỗ trợ</h2>
+                <p>Hỗ trợ kỹ thuật và tài khoản người dùng.</p>
+                <a href="tel:+842873001234">(+84) 28 7300 1234 <ion-icon name="arrow-forward-outline"></ion-icon></a>
+            </article>
+            <article class="contact-channel reveal-contact">
+                <span><ion-icon name="location-outline"></ion-icon></span>
+                <h2>Văn phòng</h2>
+                <p>Đến gặp chúng tôi tại trụ sở văn phòng Kênh K.</p>
+                <a href="#office">Xem bản đồ <ion-icon name="arrow-forward-outline"></ion-icon></a>
+            </article>
+        </section>
+
+        <section class="contact-layout container">
+            <div class="contact-main">
+                <section class="contact-card contact-form-card reveal-contact" aria-labelledby="contactFormTitle">
+                    <h2 id="contactFormTitle">Gửi liên hệ cho chúng tôi</h2>
+                    <p>Điền thông tin bên dưới, đội ngũ của Kênh K sẽ phản hồi bạn trong thời gian sớm nhất.</p>
+                    <form class="contact-form" autocomplete="off">
+                        <label>
+                            <span>Họ và tên *</span>
+                            <input type="text" name="name" placeholder="Nhập họ và tên của bạn" required>
+                        </label>
+                        <label>
+                            <span>Email *</span>
+                            <input type="email" name="email" placeholder="Nhập email của bạn" required>
+                        </label>
+                        <label class="contact-full">
+                            <span>Chủ đề *</span>
+                            <select name="topic" required>
+                                <option value="">Chọn chủ đề liên hệ</option>
+                                <option>Biên tập nội dung</option>
+                                <option>Hợp tác quảng cáo</option>
+                                <option>Hỗ trợ kỹ thuật</option>
+                                <option>Góp ý sản phẩm</option>
+                            </select>
+                        </label>
+                        <label class="contact-full">
+                            <span>Mục đích liên hệ *</span>
+                            <select name="purpose" required>
+                                <option value="">Chọn mục đích</option>
+                                <option>Gửi đề xuất</option>
+                                <option>Yêu cầu báo giá</option>
+                                <option>Báo lỗi tài khoản</option>
+                                <option>Câu hỏi khác</option>
+                            </select>
+                        </label>
+                        <label class="contact-full">
+                            <span>Nội dung *</span>
+                            <textarea name="message" rows="6" placeholder="Nhập nội dung chi tiết..."
+                                required></textarea>
+                        </label>
+                        <label class="contact-check contact-full">
+                            <input type="checkbox" checked>
+                            <span>Tôi đồng ý với <a href="#">Chính sách bảo mật</a> và cho phép Kênh K liên hệ
+                                lại.</span>
+                        </label>
+                        <button class="contact-submit contact-full" type="submit">Gửi liên hệ <ion-icon
+                                name="arrow-forward-outline"></ion-icon></button>
+                    </form>
+                </section>
+
+                <section class="office-card reveal-contact" id="office">
+                    <div>
+                        <h2>Văn phòng Kênh K</h2>
+                        <p>Lầu 10, Tòa nhà Viettel Complex, 285 Cách Mạng Tháng 8, P.12, Q.10, TP. Hồ Chí Minh, Việt
+                            Nam</p>
+                        <a href="https://www.google.com/maps/dir/?api=1&destination=Viettel%20Complex%2C%20285%20C%C3%A1ch%20M%E1%BA%A1ng%20Th%C3%A1ng%208%2C%20Ph%C6%B0%E1%BB%9Dng%2012%2C%20Qu%E1%BA%ADn%2010%2C%20TP.%20H%E1%BB%93%20Ch%C3%AD%20Minh"
+                            target="_blank" rel="noopener"><ion-icon name="navigate-outline"></ion-icon>Chỉ đường</a>
+                    </div>
+                    <div class="office-map" aria-label="Bản đồ văn phòng Kênh K">
+                        <iframe title="Bản đồ văn phòng Kênh K"
+                            src="https://maps.google.com/maps?q=Viettel%20Complex%20285%20Cach%20Mang%20Thang%208%20Phuong%2012%20Quan%2010%20Ho%20Chi%20Minh&t=&z=16&ie=UTF8&iwloc=&output=embed"
+                            loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+                    </div>
+                </section>
+            </div>
+
+            <aside class="contact-sidebar">
+                <section class="contact-card contact-info reveal-contact">
+                    <h2>Thông tin liên hệ</h2>
+                    <ul>
+                        <li><span class="contact-info-icon"><ion-icon name="mail-outline"></ion-icon></span><span>Email
+                                biên tập<strong>editor@kenhk.vn</strong></span></li>
+                        <li><span class="contact-info-icon"><ion-icon
+                                    name="megaphone-outline"></ion-icon></span><span>Hợp tác / Quảng
+                                cáo<strong>partner@kenhk.vn</strong></span></li>
+                        <li><span class="contact-info-icon"><ion-icon
+                                    name="call-outline"></ion-icon></span><span>Hotline hỗ trợ<strong>(+84) 28 7300
+                                    1234</strong></span></li>
+                        <li><span class="contact-info-icon"><ion-icon
+                                    name="globe-outline"></ion-icon></span><span>Website<strong>https://kenhk.vn</strong></span>
+                        </li>
+                    </ul>
+                </section>
+                <section class="contact-card hours-card reveal-contact">
+                    <h2><ion-icon name="time-outline"></ion-icon>Giờ làm việc</h2>
+                    <dl>
+                        <div>
+                            <dt>Thứ 2 - Thứ 6</dt>
+                            <dd>08:30 - 18:00</dd>
+                        </div>
+                        <div>
+                            <dt>Thứ 7</dt>
+                            <dd>09:00 - 17:00</dd>
+                        </div>
+                        <div>
+                            <dt>Chủ nhật</dt>
+                            <dd>Nghỉ</dd>
+                        </div>
+                    </dl>
+                </section>
+                <section class="contact-card social-card reveal-contact">
+                    <h2>Kết nối với Kênh K</h2>
+                    <p>Theo dõi chúng tôi trên các nền tảng để cập nhật nội dung mới nhất.</p>
+                    <div>
+                        <a href="#" aria-label="Facebook"><ion-icon name="logo-facebook"></ion-icon></a>
+                        <a href="#" aria-label="LinkedIn"><ion-icon name="logo-linkedin"></ion-icon></a>
+                        <a href="#" aria-label="YouTube"><ion-icon name="logo-youtube"></ion-icon></a>
+                        <a href="#" aria-label="TikTok"><ion-icon name="logo-tiktok"></ion-icon></a>
+                        <a href="#" aria-label="RSS"><ion-icon name="logo-rss"></ion-icon></a>
+                    </div>
+                </section>
+                <section class="urgent-card reveal-contact">
+                    <div>
+                        <h2>Cần hỗ trợ gấp?</h2>
+                        <p>Trò chuyện trực tiếp với đội ngũ hỗ trợ của Kênh K.</p>
+                        <a href="#">Chat ngay <ion-icon name="arrow-forward-outline"></ion-icon></a>
+                    </div>
+                    <img src="./images/linh-vat-brand/deo-tai-nghe-ai-assistant-transparent-final.png"
+                        alt="Linh vật hỗ trợ Kênh K" loading="lazy">
+                </section>
+            </aside>
+        </section>
+
+        <section class="faq-section container">
+            <div class="contact-section-head reveal-contact">
+                <h2>Câu hỏi thường gặp</h2>
+            </div>
+            <div class="faq-grid">
+                <details class="faq-item reveal-contact">
+                    <summary>Thời gian phản hồi liên hệ là bao lâu?</summary>
+                    <p>Thông thường chúng tôi phản hồi trong 24 giờ làm việc, các yêu cầu quảng cáo có thể cần thêm thời
+                        gian để tư vấn chi tiết.</p>
+                </details>
+                <details class="faq-item reveal-contact">
+                    <summary>Làm sao để hợp tác nội dung hoặc sự kiện?</summary>
+                    <p>Bạn gửi thông tin qua email partner@kenhk.vn hoặc form liên hệ, kèm mục tiêu, thời gian và tài
+                        liệu liên quan.</p>
+                </details>
+                <details class="faq-item reveal-contact">
+                    <summary>Tôi có thể gửi bài viết cộng tác không?</summary>
+                    <p>Có. Đội ngũ biên tập sẽ xem xét chủ đề, chất lượng nội dung và phản hồi hướng dẫn tiếp theo.</p>
+                </details>
+                <details class="faq-item reveal-contact">
+                    <summary>Tôi quên mật khẩu tài khoản, phải làm sao?</summary>
+                    <p>Bạn liên hệ hotline hoặc gửi email hỗ trợ, cung cấp email đăng ký để đội ngũ kiểm tra nhanh hơn.
+                    </p>
+                </details>
+                <details class="faq-item reveal-contact">
+                    <summary>Chi phí quảng cáo trên Kênh K là bao nhiêu?</summary>
+                    <p>Chi phí phụ thuộc vào gói hiển thị, thời lượng và mục tiêu chiến dịch. Kênh K sẽ gửi báo giá theo
+                        nhu cầu cụ thể.</p>
+                </details>
+                <details class="faq-item reveal-contact">
+                    <summary>Kênh K có tuyển dụng không?</summary>
+                    <p>Các vị trí mở sẽ được cập nhật trong chuyên mục tuyển dụng. Bạn cũng có thể gửi hồ sơ giới thiệu
+                        qua email.</p>
+                </details>
+            </div>
+            <a class="faq-more reveal-contact" href="#">Xem tất cả câu hỏi thường gặp <ion-icon
+                    name="arrow-forward-outline"></ion-icon></a>
+        </section>
+
+        <section class="author-newsletter-strip container reveal-contact">
+            <div class="strip-icon"><img src="./images/gioi-thieu/mail-lien-he.png" alt=""></div>
+            <div>
+                <h2>Đừng bỏ lỡ bất kỳ xu hướng quan trọng nào!</h2>
+                <p>Đăng ký nhận bản tin Kênh K để cập nhật kiến thức mới nhất, bài viết nổi bật và tài nguyên giá trị
+                    mỗi tuần, hoàn toàn miễn phí.</p>
+            </div>
+            <form autocomplete="off">
+                <input type="email" placeholder="Nhập email của bạn" aria-label="Nhập email của bạn">
+                <button type="submit">Đăng ký nhận tin</button>
+            </form>
+            <ul>
+                <li><ion-icon name="checkmark-outline"></ion-icon>Không spam</li>
+                <li><ion-icon name="checkmark-outline"></ion-icon>Nội dung chọn lọc</li>
+                <li><ion-icon name="checkmark-outline"></ion-icon>Gửi 2-3 email mỗi tuần</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <div class="footer-brand">
+                <a href="/" class="footer-logo"><img src="./images/logo/logo-kenhk.png" alt="Kênh K"></a>
+                <p>Kênh K là nền tảng nội dung hàng đầu về công nghệ, marketing và thương mại điện tử dành cho doanh
+                    nghiệp và nhà sáng tạo Việt Nam.</p>
+                <ul class="footer-social">
+                    <li><a href="#" aria-label="Facebook"><ion-icon name="logo-facebook"></ion-icon></a></li>
+                    <li><a href="#" aria-label="LinkedIn"><ion-icon name="logo-linkedin"></ion-icon></a></li>
+                    <li><a href="#" aria-label="YouTube"><ion-icon name="logo-youtube"></ion-icon></a></li>
+                    <li><a href="#" aria-label="TikTok"><ion-icon name="logo-tiktok"></ion-icon></a></li>
+                    <li><a href="#" aria-label="RSS"><ion-icon name="logo-rss"></ion-icon></a></li>
+                </ul>
+            </div>
+            <nav class="footer-col" aria-label="Chuyên mục">
+                <h3>Chuyên mục</h3>
+                <ul>
+                    <li><a href="#">Công nghệ</a></li>
+                    <li><a href="#">Marketing</a></li>
+                    <li><a href="#">Thương mại điện tử (TMĐT)</a></li>
+                    <li><a href="#">AI</a></li>
+                    <li><a href="#">Startup</a></li>
+                    <li><a href="#">Case Study</a></li>
+                    <li><a href="#">Video</a></li>
+                </ul>
+            </nav>
+            <nav class="footer-col" aria-label="Tiện ích">
+                <h3>Tiện ích</h3>
+                <ul>
+                    <li><a href="#">Báo cáo &amp; Tài nguyên</a></li>
+                    <li><a href="#">Sự kiện</a></li>
+                    <li><a href="#">Podcast</a></li>
+                    <li><a href="#">Jobs</a></li>
+                    <li><a href="#">Newsletter</a></li>
+                    <li><a href="#">Cộng đồng Kênh K</a></li>
+                </ul>
+            </nav>
+            <nav class="footer-col" aria-label="Về chúng tôi">
+                <h3>Về chúng tôi</h3>
+                <ul>
+                    <li><a href="#">Giới thiệu</a></li>
+                    <li><a href="#">Liên hệ</a></li>
+                    <li><a href="#">Quảng cáo</a></li>
+                    <li><a href="#">Điều khoản sử dụng</a></li>
+                    <li><a href="#">Chính sách bảo mật</a></li>
+                </ul>
+            </nav>
+            <div class="footer-col footer-connect">
+                <h3>Kết nối với chúng tôi</h3>
+                <div class="footer-apps">
+                    <a href="#" class="app-btn" aria-label="Tải trên App Store">
+                        <img class="app-btn-icon" src="./images/footer/app-store.png" alt="" loading="lazy">
+                        <span class="app-btn-label"><small>Tải trên</small>App Store</span>
+                    </a>
+                    <a href="#" class="app-btn" aria-label="Tải trên Google Play">
+                        <img class="app-btn-icon" src="./images/footer/google-play.png" alt="" loading="lazy">
+                        <span class="app-btn-label"><small>Tải trên</small>Google Play</span>
+                    </a>
+                </div>
+                <p class="footer-community-label">Tham gia cộng đồng Kênh K</p>
+                <div class="footer-community">
+                    <span class="avatar"><img src="https://i.pravatar.cc/64?img=1" alt=""></span>
+                    <span class="avatar"><img src="https://i.pravatar.cc/64?img=5" alt=""></span>
+                    <span class="avatar"><img src="https://i.pravatar.cc/64?img=8" alt=""></span>
+                    <span class="avatar"><img src="https://i.pravatar.cc/64?img=15" alt=""></span>
+                    <span class="avatar"><img src="https://i.pravatar.cc/64?img=24" alt=""></span>
+                    <span class="avatar"><img src="https://i.pravatar.cc/64?img=32" alt=""></span>
+                    <span class="avatar avatar--count">+1.2K</span>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">© 2026 Kênh K. All rights reserved.</div>
+        </div>
+    </footer>
+
+    <script src="js/home.js"></script>
+    <script src="js/lien-he.js"></script>
+</body>
+
+</html>
